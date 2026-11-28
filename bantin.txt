@@ -1,36 +1,38 @@
-BẢN TIN VÀNG tối 28/11 (24h tới, đến 18:45 29/11) – RỦI RO 4/5 – NÊN TẮT BOT CẢ 24H TỚI (đến 18:45 29/11; giữ tắt khi mở phiên khoảng 06:00 30/11)
+BẢN TIN VÀNG sáng 29/11 (24h tới, đến 06:45 30/11) – RỦI RO 4/5 – NÊN TẮT BOT CẢ 24H TỚI (đến 06:45 30/11; giữ tắt qua lúc mở phiên khoảng 06:00 30/11)
 
-Biên độ hôm qua (27/11): 3,2% (~116$, 3.569,6–3.686,0) → ngày giao dịch kế tiếp nguy hiểm ~26% – THỊ TRƯỜNG LOẠN: (1) biên độ ngày gần nhất ≥3%; (2) 23–25/11 đều ≥2,5%; (4) 27/11 có nhịp tăng một chiều ~116$.
+Biên độ hôm qua (27/11, phiên gần nhất đã đóng): 3,2% (~116$, 3.569,6–3.686,0) → ngày giao dịch kế tiếp nguy hiểm ~26% – THỊ TRƯỜNG LOẠN: (1) biên độ ngày gần nhất ≥3%; (2) nhiều phiên ≥2,5% trong 5 phiên gần nhất; (4) 27/11 có nhịp tăng một chiều ~116$.
 
 Giá vàng & xu hướng:
-Vàng đóng tuần ~3.653 (+87,5$, +2,45% ngày 27/11), hồi mạnh từ đáy 14–15 tháng ~3.430 đầu tuần. Thị trường đang nghỉ cuối tuần, không có giá mới. D1 vẫn giảm, H4 đảo chiều tăng. Lợi suất 10 năm ~4,93%, USD mạnh lên.
+Thị trường đang nghỉ cuối tuần, không có giá mới. Vàng đóng tuần ~3.653 (+3,25% cả tuần, tuần tăng đầu tiên sau 3 tuần), hồi mạnh từ đáy ~3.446 ngày 25/11 (thấp nhất từ 08/2025). D1 vẫn giảm, H4 đảo chiều tăng. Bạc tăng 6,3% trong tuần. Thị trường gần như chắc chắn Fed TĂNG 25bp ngày 9/12.
 
 CẢN & HỖ TRỢ
-Kháng cự 3: 3.742 (+89$) – đỉnh đóng cửa 18/11; phá lên → 3.780–3.800 (~130–150$), rổ SELL quá tầng 10
-Kháng cự 2: 3.697–3.700 (+45$) – cản Kitco, số tròn; phá lên → 3.742 (~45$ thêm), rổ SELL nguy hiểm
+Kháng cự 3: 3.742 (+89$) – đỉnh 18/11; phá lên → 3.780–3.800 (~40–60$ thêm), rổ SELL quá tầng 10
+Kháng cự 2: 3.690–3.700 (+40$) – mục tiêu StoneX, số tròn; phá lên → 3.742 (~45$ một mạch), rổ SELL nguy hiểm
 Kháng cự 1: 3.686 (+33$) – đỉnh 27/11
 Giá hiện tại: ~3.653 (đóng cửa 27/11)
-Hỗ trợ 1: 3.595–3.606 (−50$) – hỗ trợ Kitco, điểm phá nêm giảm; thủng → 3.570–3.550 (~40–55$ thêm, tổng ~100$ một mạch), rổ BUY có thể xuống tầng 10
-Hỗ trợ 2: 3.550–3.570 (−85$) – đáy 27/11; thủng → 3.503–3.520
-Hỗ trợ 3: 3.503–3.520 (−140$) – hỗ trợ Kitco; thủng → đáy 15 tháng ~3.430
-Kịch bản nguy hiểm nhất cho bot: tin cuối tuần (Hormuz, OPEC+ 29/11) làm giá mở GAP sáng 30/11 rồi chạy tiếp 60$+ trong phiên châu Á thanh khoản mỏng; hoặc chốt lời sau cú tăng 116$ kéo giá thủng 3.595 về 3.550 (rổ BUY cháy).
+Hỗ trợ 1: 3.595–3.606 (−50$) – điểm phá nêm giảm (StoneX); thủng → 3.567–3.550 (~40–55$ thêm, tổng ~100$ một mạch), rổ BUY có thể xuống tầng 10
+Hỗ trợ 2: 3.550–3.570 (−85$) – đáy 27/11, đóng cửa 26/11; thủng → 3.503–3.520
+Hỗ trợ 3: 3.446–3.503 (−150 đến −207$) – đáy tuần/đáy ~15 tháng; thủng → mở rộng xu hướng giảm D1
+Kịch bản nguy hiểm nhất cho bot: tin Hormuz hoặc kết quả OPEC+ trong Chủ nhật làm giá mở GAP khoảng 06:00 30/11 rồi chạy tiếp 60$+ trong phiên châu Á thanh khoản mỏng; hoặc chốt lời cuối tháng (30/11) kéo giá thủng 3.595 về 3.550 (rổ BUY cháy).
 
 LỊCH 24H TỚI
-18:45 28/11 → 18:45 29/11 – thị trường vàng đóng cửa cuối tuần
-29/11 – OPEC+ họp về hạn ngạch 2027 (chưa có giờ cụ thể) – ⚠️ bot không né, ảnh hưởng giá mở cửa
-Xa hơn: khoảng 06:00 30/11 mở phiên tuần mới (nguy cơ gap) – ⚠️ bot không né; 21:45 30/11 Chicago PMI – ⚠️ bot không né; 22:00 01/12 ISM sản xuất Mỹ – ⚠️ bot không né; NFP 20:30 04/12 – bot tự né; FOMC 9/12 (thị trường nghiêng về TĂNG 25bp).
+06:45 29/11 → ~06:00 30/11 – thị trường vàng đóng cửa cuối tuần
+29/11 (giờ chưa công bố, các lần trước khoảng 18:00 giờ VN) – OPEC+ họp hạn ngạch 2027, dự kiến giữ nguyên/hoãn quyết định – ⚠️ bot không né, ảnh hưởng dầu và giá mở cửa
+~06:00 30/11 – mở phiên tuần mới, nguy cơ gap – ⚠️ bot không né
+Xa hơn: 30/11 chốt sổ cuối tháng; 21:45 30/11 Chicago PMI – ⚠️ bot không né; 22:00 01/12 ISM sản xuất Mỹ – ⚠️ bot không né; 20:30 04/12 NFP – bot tự né; FOMC 9/12 (đã định giá ~99% tăng 25bp).
 
 Điểm nóng địa chính trị (24h qua):
-– 27/11: máy bay Mỹ bắn hỏng tàu Pacific Archer rời Bandar Abbas ở vịnh Oman; Iran (Mokhber) tuyên bố Hormuz sẽ không mở lại trong điều kiện bị phong tỏa.
-– IRGC nói tàu chở dầu trúng thủy lôi khi đi qua Hormuz; JMIC xếp mối đe dọa Hormuz mức NGHIÊM TRỌNG (17 tàu bị tấn công từ 01/11).
-– Nhà máy lọc dầu Jazan (Ả Rập Xê Út) bị tấn công. Chưa có lịch đàm phán hay hạn chót Iran nào.
+– 28/11 (Ngày Hải quân Iran): Tổng tư lệnh quân đội Hatami tuyên bố eo Hormuz "sẽ tiếp tục đóng cho tới khi điều kiện của Iran được đáp ứng"; Phó tổng tham mưu Heydari nói quân đội "sẵn sàng tuyệt đối" đáp trả.
+– IRGC tuyên bố sẽ phá phong tỏa của Mỹ; CENTCOM bác bỏ các tuyên bố của Iran về việc đánh tàu sân bay USS Abraham Lincoln và thu phí qua Hormuz.
+– Phái đoàn an ninh cấp cao Iraq tới Tehran. Chưa có lịch đàm phán hay hạn chót Mỹ–Iran nào.
 
-Lý do chấm điểm: thị trường đang loạn (biên độ 27/11 3,2%, 4/5 phiên gần nhất ≥2,5%), chiến sự Hormuz leo thang trong lúc nghỉ cuối tuần, OPEC+ họp Chủ nhật → rủi ro gap và chạy một mạch đầu tuần cao. 24h tới không có giao dịch nên tắt bot không mất gì.
+Lý do chấm điểm: thị trường vẫn loạn (27/11 biên độ 3,2%, cú tăng 116$ một mạch), Hormuz tiếp tục leo thang lời lẽ trong lúc nghỉ cuối tuần, OPEC+ họp Chủ nhật → rủi ro gap và chạy một mạch khi mở phiên 30/11 cao. Gần như toàn bộ 24h tới thị trường đóng cửa nên tắt bot không mất gì.
 Điều kiện chạy lại: có ít nhất 1 ngày biên độ <1,5%, giá đi ngang giữ trên 3.595 (hoặc tích lũy rõ ràng), không có leo thang mới ở Hormuz.
 
 Nguồn:
-https://www.kitco.com/news/article/2026-11-27/gold-climbs-above-3650-silver-surges-wall-street-rebounds-sharply-kitco-pm
-https://ianjvv2.substack.com/p/the-iran-saga-update-28-november
-https://www.jpost.com/middle-east/iran-news/article-916328
+https://financefeeds.com/gold-price-today-3653-saturday-week-ahead-first-weekly-gain-in-three-weeks-bull-3742-bear-3567/
+https://www.tribuneindia.com/news/iran/iranian-army-chief-asserts-strait-of-hormuz-to-remain-closed-until-tehrans-conditions-are-met
+https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html
+https://admiralmarkets.com/analytics/traders-blog/opec-meeting-november-29-2026-preview
 
 Chỉ đánh giá rủi ro cho bot lưới, không phải khuyến nghị mua/bán.
