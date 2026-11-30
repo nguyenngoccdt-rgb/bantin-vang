@@ -1,37 +1,39 @@
-BẢN TIN VÀNG sáng 30/11 (24h tới, đến 06:45 01/12) – RỦI RO 5/5 – NÊN TẮT BOT CẢ 24H TỚI (đến 06:45 01/12)
+BẢN TIN VÀNG tối 30/11 (24h tới, đến 18:45 01/12) – RỦI RO 4/5 – NÊN TẮT BOT CẢ 24H TỚI (đến 18:45 01/12)
 
-Biên độ hôm qua (27/11): 3,2% (~116$, 3.569,6–3.686,0) → 24h tới nguy hiểm ~26% – THỊ TRƯỜNG LOẠN: biên độ ngày gần nhất ≥3%; nhiều phiên ≥2,5% trong 5 phiên; 27/11 tăng một chiều ~116$.
+Biên độ hôm qua (27/11, ngày gần nhất đã đóng): 3,2% (~116$, 3.569,6–3.686,0) → 24h tới nguy hiểm ~26% – THỊ TRƯỜNG LOẠN: biên độ ngày gần nhất ≥3%; 5 phiên gần nhất có nhiều ngày ≥2,5% (đáy 3.446 ngày 25/11 rồi bật ~240$).
 
 Giá vàng & xu hướng:
-Đóng 27/11 ~3.653, bật từ đáy 3.427–3.446 ngày 25/11 (thấp nhất 15 tháng); tháng 11 giảm ~6%. Giá mở phiên 06:00 30/11: chưa có dữ liệu. D1 giảm, H4 hồi tăng. Fed gần như chắc tăng 25bp 10/12, USD gần đỉnh 22 tháng.
+Mở tuần quanh 3.647–3.653, lên ~3.674 lúc 10:24 30/11, quanh 3.657–3.660 lúc 13:40 30/11 (các nguồn lệch nhau vài $). Phiên hôm nay hẹp hơn hẳn tuần trước (~30–40$). D1 vẫn giảm (tháng 11 −5,4%, tháng giảm thứ 3), H4 hồi tăng nhưng chững dưới 3.700. USD sát đỉnh 20 tháng, lợi suất 10 năm ~4,94%, thị trường đặt cược ~95% Fed tăng 25bp ngày 10/12.
 
 CẢN & HỖ TRỢ
-Kháng cự 2: 3.742 (+89$) – phá lên → 3.800–3.830 (~60–90$ thêm), rổ SELL nguy hiểm
-Kháng cự 1: 3.686–3.700 (+33–47$) – phá → 3.742 (~45$ một mạch)
-Giá hiện tại: ~3.653 (đóng 27/11)
-Hỗ trợ 1: 3.595–3.606 (−50$) – thủng → 3.550–3.567 (tổng ~100$ một mạch), rổ BUY có thể xuống tầng 10
-Hỗ trợ 2: 3.500–3.529 (−125$) – thủng → 3.427–3.446 (đáy 15 tháng)
-Kịch bản nguy hiểm nhất: tin tàu dầu trúng mìn ở Hormuz → dầu, lợi suất, USD tăng khi mở phiên → vàng rơi một mạch thủng 3.595 về 3.550 trong phiên châu Á (như 19/11); hoặc tăng vọt vì trú ẩn phá 3.700. Cả hai chiều đều có thể vượt 58$.
+Kháng cự 2: 3.742 (+82$) – phá lên → 3.784–3.800 (thêm ~45–60$), rổ SELL có thể xuống sâu
+Kháng cự 1: 3.697–3.706 (+40$, Fibo 50% nhịp giảm) – phá → 3.742 (~45$ một mạch)
+Giá hiện tại: ~3.660
+Hỗ trợ 1: 3.631–3.652 (−10–30$) – thủng → 3.595–3.600 (~60$ một mạch từ giá hiện tại), rổ BUY có thể tới tầng 10
+Hỗ trợ 2: 3.567–3.578 (−85–95$) – thủng → 3.515 rồi 3.446 (đáy 15 tháng), vượt xa sức chịu 58$
+Kịch bản nguy hiểm nhất: thêm tàu trúng mìn hoặc Mỹ đáp trả ở Hormuz → dầu, lợi suất, USD bật → vàng rơi một mạch thủng 3.631 về 3.595–3.567 (như 19/11, có thể ngay phiên châu Á). Chiều ngược lại: tin bất ngờ về đề xuất mở Hormuz trong 2 ngày hoặc leo thang lớn → vàng giật mạnh phá 3.700.
 
 LỊCH 24H TỚI
-06:00 30/11 – mở phiên tuần mới sau tin Hormuz, nguy cơ gap – ⚠️ bot không né
-08:30 30/11 – PMI Trung Quốc (NBS) – ⚠️ bot không né
-Cả ngày 30/11 – chốt sổ cuối tháng, CPI Đức/Ý – ⚠️ bot không né
-21:45 30/11 – Chicago PMI – ⚠️ bot không né
-Xa hơn: 22:00 01/12 ISM sản xuất + JOLTS – ⚠️ bot không né; 20:30 04/12 NFP – bot tự né; 02:00 10/12 FOMC – bot tự né.
+21:45 30/11 – Chicago PMI (dự báo 55) – ⚠️ bot không né
+Đêm 30/11 – chốt sổ cuối tháng/đóng nến tháng – ⚠️ bot không né
+06:30 01/12 – Thất nghiệp Nhật – ⚠️ bot không né
+Sáng–chiều 01/12 – PMI sản xuất châu Á/châu Âu – ⚠️ bot không né
+Phát biểu quan chức Fed trong 24h tới: chưa có dữ liệu
+Xa hơn: 22:00 01/12 ISM sản xuất (dự báo 55,0) + JOLTS – ⚠️ bot không né; 19:15 02/12 ADP – ⚠️ bot không né; 22:00 03/12 ISM dịch vụ – ⚠️ bot không né; 20:30 04/12 NFP – bot tự né; 02:00 10/12 FOMC – bot tự né.
 
 Địa chính trị (24h qua):
-– 29/11: IRGC tuyên bố 3 tàu dầu (có 1 siêu tàu) trúng thủy lôi, nổ cháy gần Oman – leo thang mới, chưa xác minh độc lập.
-– Iran giữ đóng Hormuz; Mỹ duy trì phong tỏa, có tin Mỹ vô hiệu hóa 1 tàu Iran ở vịnh Oman.
-– Liên quân Saudi đánh Houthi, Houthi dọa các cảng.
+– IRGC: 3 tàu dầu trúng thủy lôi trong eo Hormuz ngày 29/11 (chiếc thứ 3 nổ cách đảo Ghanam 2km, bị bỏ lại); Iran đổ lỗi tàu đi "tuyến trái phép" theo hướng dẫn của CENTCOM.
+– Ngoại trưởng Araghchi: đề xuất mở lại Hormuz trong 2 ngày "vẫn còn trên bàn" nếu Mỹ chấp nhận điều kiện, nhưng chưa có tiến triển mới với Washington. Tổng thống Pezeshkian: muốn đàm phán nhưng "không chấp nhận bị sỉ nhục".
+– Có tin Mỹ phá hủy tàu Iran bị cáo buộc rải mìn (chưa xác minh chi tiết).
 
-Lý do: thị trường vẫn loạn, thêm leo thang quân sự ở Hormuz đúng lúc mở phiên tuần và chốt sổ cuối tháng → chạy một mạch 60$+ có thể xảy ra bất kỳ giờ nào.
-Chạy lại khi: có 1 ngày biên độ <1,5%, giá đi ngang trên 3.595, không thêm vụ tấn công tàu.
+Lý do: vẫn kích hoạt quy tắc loạn (27/11 biên độ 3,2%, tuần trước biến động 240$), cộng chiến sự Hormuz leo thang theo kiểu không báo trước và khả năng có tin đàm phán bất ngờ → cú chạy 60$+ có thể đến bất kỳ giờ nào. Hạ từ 5 xuống 4 vì phiên 30/11 đã hẹp lại (~1%).
+Chạy lại khi: 30/11 và 01/12 đều đóng với biên độ <1,5%, giá đi ngang trên 3.631, không có thêm vụ tấn công tàu.
 
 Nguồn:
-https://www.shafaq.com/en/Middle-East/IRGC-Third-oil-tanker-strikes-mine-in-Hormuz
-https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648
-https://www.fxstreet.com/analysis/gold-weekly-forecast-holiday-shortened-week-leaves-a-lot-to-be-desired-for-bulls-202611271349
-https://roboforex.com/beginners/analytics/forex-forecast/gold/xau-usd-gold-weekly-forecast-2026-11-27/
+https://financefeeds.com/gold-price-today-3674-monday-third-monthly-loss-payrolls-4-december-bull-3742-bear-3567/
+https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-china-keeps-buying-can-gold-clear-3697-1648389
+https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says
+https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html
+https://www.riotimesonline.com/global-economy-briefing-november-30-2026/
 
 Chỉ đánh giá rủi ro cho bot lưới, không phải khuyến nghị mua/bán.
