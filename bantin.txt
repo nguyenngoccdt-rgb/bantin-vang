@@ -25,7 +25,7 @@ Xa hơn: 19:15 02/12 ADP – ⚠️ bot không né; 22:00 03/12 ISM dịch vụ 
 – Mỹ: phong tỏa cảng Iran vẫn tiếp tục; CENTCOM nói đã phá hủy thiết bị rải mìn của Iran ngày 29/11, các tuyến chính đã thông. UKMTO báo 1 tàu dầu trúng vật thể lạ gần Khasab ngày 27/11.
 – Đàm phán gián tiếp không có tiến triển mới; Iran giữ đề xuất mở lại Hormuz trong 48 giờ nếu Mỹ nới hạn chế. Đồng rial lập đáy kỷ lục.
 
-Lý do: quy tắc loạn vẫn kích hoạt (3 ngày ≥2,5% trong 5 phiên, phiên 30/11 lại rơi ~85$ một mạch sau khi chạm 3.700), giá đang kẹt giữa 3.619 và 3.700 nên phá bên nào cũng dễ chạy 60$+. Thêm ISM tối nay bot không né và Hormuz căng thẳng, không báo trước.
+Lý do: quy tắc loạn vẫn kích hoạt (3 ngày ≥2,5% trong 5 phiên, phiên 30/11 lại rơi ~85$ một mạch sau khi chạm 3.700), giá đang kẹt giữa 3.619 và 3.700 nên phá bên nào cũng dễ chạy 60$+. Thêm ISM 22:00 01/12 bot không né và Hormuz căng thẳng, không báo trước.
 Chạy lại khi: có 1 ngày đóng với biên độ <1,5%, giá đi ngang trên 3.601 và không có vụ tấn công/đụng độ mới ở Hormuz.
 
 Nguồn:
