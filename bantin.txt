@@ -1,41 +1,44 @@
-BẢN TIN VÀNG tối 02/12 (24h tới, đến 18:45 03/12) – RỦI RO 4/5 – NÊN TẮT BOT CẢ 24H TỚI (đến 18:45 03/12)
+BẢN TIN VÀNG sáng 03/12 (24h tới, đến 06:45 04/12) – RỦI RO 4/5 – NÊN TẮT BOT CẢ 24H TỚI (đến 06:45 04/12)
 
-Biên độ hôm qua (01/12): ~1,8% (~66$, 3.602–3.668) → 24h tới nguy hiểm ~9% – THỊ TRƯỜNG LOẠN: 5 phiên gần nhất có 2 ngày biên độ ≥2,5% (25/11 ~4,2%, 27/11 ~3,6%).
+Biên độ hôm qua (02/12): ~3,0% (~111$, 3.570–3.681) → 24h tới nguy hiểm ~26% – THỊ TRƯỜNG LOẠN: (1) ngày đóng gần nhất ≥3%; (2) 5 phiên có 2 ngày ≥2,5% (27/11 ~3,6%, 02/12 ~3,0%); (4) 24h qua có nhịp tăng ~110$ một mạch 3.570→3.681.
 
 Giá vàng & xu hướng:
-Phiên Á 02/12 vàng thủng 3.600, xuống đáy 3.571 (thấp hơn đáy hôm qua ~31$), rồi hồi một mạch ~60$ lên 3.629–3.635 trong phiên Âu nhờ tin Hormuz. Hiện ~3.630 (+0,7% trong ngày), biên độ hôm nay đã ~1,7%. D1 vẫn giảm (3 tháng giảm liên tiếp, đáy năm 3.426 ngày 25/11); H4 đi ngang 3.570–3.670, dưới 3.700. DXY 104,7 (gần đỉnh 21 tháng), lợi suất 10 năm 5,05%, 30 năm: chưa có dữ liệu mới; Brent ~95–96$ (+1,2%); thị trường định giá ~88% Fed tăng 25bp ngày 10/12, ~12% tăng 50bp. USD/JPY 161,4, sát vùng Nhật can thiệp. Vàng Thượng Hải: chưa có dữ liệu.
+02/12 vàng thủng 3.600 phiên Á, đáy 3.570, rồi bật một mạch lên 3.681 (đỉnh 1 tuần) nhờ tin tàu dầu trúng mìn ở Hormuz và ADP yếu (76k/dự báo 80k). Đóng ~3.660 (+1,5%). Sáng 03/12 phiên Á quanh 3.660. D1 vẫn giảm (3 tháng giảm, đáy năm 3.426 ngày 25/11); H4 hồi trong vùng 3.570–3.700.
+DXY ~104,8 (gần đỉnh 21 tháng), lợi suất 10 năm ~5,07%, 30 năm: chưa có dữ liệu; Brent ~95–96$. Thị trường định giá ~91% Fed tăng 25bp ngày 09/12. USD/JPY ~161, sát vùng Nhật can thiệp. Vàng Thượng Hải: chưa có dữ liệu.
 
-CẢN & HỖ TRỢ (tính từ ~3.630)
-Kháng cự 2: 3.700 (+70$, đỉnh 30/11) – phá lên → 3.785 (thêm ~85$), rổ SELL vượt sức chịu
-Kháng cự 1: 3.668 (+38$, đỉnh 01/12) – phá → 3.700, từ giá hiện tại đã ~70$ một mạch, rổ SELL quá tầng 10
-Giá hiện tại: ~3.630
-Hỗ trợ 1: 3.600 (−30$, số tròn) – thủng → 3.571 (thêm ~30$, tổng ~60$), rổ BUY tới tầng 10
-Hỗ trợ 2: 3.571 (−59$, đáy 02/12) – thủng → 3.513–3.521 (~110$ một mạch), cháy nếu không hồi
-Hỗ trợ 3: 3.513–3.521 (−115$, đóng cửa 20/11) – thủng → 3.426 đáy năm (thêm ~90$)
-Kịch bản nguy hiểm nhất: ADP 20:15 02/12 mạnh + lợi suất vượt 5,1% → vàng mất 3.600, test lại 3.571, thủng là rơi một mạch về 3.520. Ngược lại: tàu dầu trúng mìn được xác nhận/Mỹ đánh Iran, hoặc Nhật can thiệp đồng yên làm USD rơi → vàng giật qua 3.668 lên 3.700, có thể xảy ra bất kỳ giờ nào kể cả phiên Á.
+CẢN & HỖ TRỢ (tính từ ~3.660)
+Kháng cự 2: 3.700 (+40$, đỉnh 30/11) – phá lên → 3.775 (thêm ~75$, tổng ~115$), rổ SELL vượt sức chịu
+Kháng cự 1: 3.681 (+21$, đỉnh 02/12) – phá → 3.700 rồi 3.775, rổ SELL dễ quá tầng 10
+Giá hiện tại: ~3.660
+Hỗ trợ 1: 3.627 (−33$, đóng cửa 30/11, SMA200 H4) – thủng → 3.600 (~60$ một mạch), rổ BUY tới tầng 10
+Hỗ trợ 2: 3.600 (−60$, số tròn) – thủng → 3.570 (~90$ một mạch), quá sức chịu
+Hỗ trợ 3: 3.570 (−90$, đáy 02/12) – thủng → 3.520 rồi 3.426 đáy năm
+Kịch bản nguy hiểm nhất: ISM dịch vụ 22:00 03/12 mạnh + lợi suất vượt 5,1% → vàng mất 3.627, rơi một mạch về 3.600–3.570. Ngược lại: Nhật can thiệp đồng yên sau cuộc gọi Katayama–Bessent (21:00 03/12) làm USD sụp, hoặc Mỹ/Iran đánh lớn ở Hormuz → vàng giật qua 3.681–3.700, có thể bất kỳ giờ nào kể cả phiên Á 04/12.
 
 LỊCH 24H TỚI
-20:15 02/12 – ADP việc làm tháng 11 (dự báo ~80 nghìn) – ⚠️ bot không né
-22:30 02/12 – Tồn kho dầu EIA – ⚠️ bot không né
-Sau 04:00 03/12 – KQKD Salesforce, Snowflake (ảnh hưởng nhỏ) – ⚠️ bot không né
-Phát biểu Fed: không có (giai đoạn im lặng trước họp 08–09/12)
-Cả ngày – tin Iran/Hormuz/Houthi, can thiệp đồng yên bất ngờ – ⚠️ bot không né
-Xa hơn: 19:30 03/12 Challenger, 20:30 03/12 trợ cấp thất nghiệp, 22:00 03/12 ISM dịch vụ – ⚠️ bot không né; 20:30 04/12 NFP – bot tự né; ~04:57 05/12 đóng phiên cuối tuần – bot tự né; 02:00 10/12 FOMC – bot tự né.
+19:30 03/12 – Challenger cắt giảm việc làm – ⚠️ bot không né
+20:30 03/12 – Trợ cấp thất nghiệp lần đầu – ⚠️ bot không né
+21:00 03/12 – Bộ trưởng Tài chính Nhật Katayama họp trực tuyến với Bessent về đồng yên (rủi ro can thiệp) – ⚠️ bot không né
+21:45 03/12 – PMI dịch vụ S&P (chốt) – ⚠️ bot không né
+22:00 03/12 – ISM dịch vụ tháng 11 – ⚠️ bot không né
+Trong ngày 03/12 – phát biểu CEO Nvidia Huang (chưa rõ giờ); Fed đang im lặng trước họp – ⚠️ bot không né
+Cả ngày – tin Iran/Hormuz bất ngờ – ⚠️ bot không né
+Xa hơn: 20:30 04/12 NFP (dự báo ~90k, thất nghiệp 4,1%) – bot tự né; ~04:57 05/12 đóng phiên cuối tuần – bot tự né; 02:00 10/12 FOMC – bot tự né.
 
 Địa chính trị (24h qua):
-– Trump nói Mỹ không còn tìm thỏa thuận với Iran, giữ phong tỏa cảng Iran "bao lâu cũng được"; quan chức Mỹ nói tấn công Iran vẫn nằm trên bàn.
-– IRGC nói 2 tàu dầu trúng mìn, bốc cháy ở eo Hormuz (chưa xác nhận độc lập); Iran nói có kế hoạch "cụ thể" phá phong tỏa, không mở lại Hormuz khi còn phong tỏa.
-– Houthi bắn tên lửa vào Jazan (Ả Rập Xê Út), bị đánh chặn.
-– Nga–Ukraine: Ngoại trưởng Rubio cảnh báo nguy cơ chiến tranh lan rộng tăng.
+– IRGC nói 2 tàu dầu trúng mìn, cháy ở Hormuz; UKMTO xác nhận 1 tàu LNG trúng vật thể lạ khi rời eo ngày 02/12.
+– Tư lệnh quân đội Iran dọa phá hủy cơ sở năng lượng toàn vùng nếu hạ tầng năng lượng Iran bị đánh; Chủ tịch Quốc hội Ghalibaf nói tình trạng phong tỏa "không chiến không hòa" không thể kéo dài.
+– Báo Mỹ: Mỹ mất 3 drone trong 72 giờ, không kích phòng không Iran gần như cách ngày; Trump chưa quyết định có mở lại chiến dịch lớn.
+– Ả Rập Xê Út và Qatar ký hiệp ước phối hợp quốc phòng.
 
-Lý do: quy tắc loạn vẫn kích hoạt (25/11, 27/11 ≥2,5% trong 5 phiên); hôm nay đã có nhịp hồi ~60$ một mạch 3.571→3.630; ADP tối nay bot không né, Iran–Mỹ leo thang lời lẽ, tin mìn ở Hormuz.
-Chạy lại khi: 25/11 rời khung 5 phiên (từ sáng 03/12) nếu 02/12 đóng biên độ <2,5%, có 1 ngày đóng biên độ <1,5%, giá giữ trên 3.571–3.600 và không có tấn công thật ở Vịnh.
+Lý do: 3/4 điều kiện loạn kích hoạt; ngày 02/12 biên độ 3% với nhịp 110$ một chiều, xác suất ngày nguy hiểm ~26%; tối nay có ISM, rủi ro can thiệp yên và Hormuz leo thang, đều không nằm trong danh sách bot tự né.
+Chạy lại khi: có 1 ngày đóng biên độ <1,5%, giá đi ngang trong 3.600–3.700 và không có tấn công lớn ở Vịnh; sớm nhất xem xét sau NFP và đóng phiên cuối tuần.
 
 Nguồn:
-https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---2nd-december-2026
-https://www.mitrade.com/au/insights/commodity-analysis/gold-price/gold-price-holds-above-3600
-https://www.iux24.com/news/gold-prices-fall-as-the-us-dollar-strengthens-and-investors-await-key-labor-data-20261202/
-https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/
-https://tradingeconomics.com/commodity/gold
+https://www.kitco.com/price/precious-metals
+https://www.newsquawk.com/headlines/newsquawk-european-market-wrap---2nd-december-2026
+https://finscans.com/news/2026/12/02/gold-rallies-to-3650-as-adp-payrolls-miss-80k-estimate
+https://www.tmgm.com/en-eu/analysis/market-news/article/gold-rebounds-above-3-650-as-weak-us-adp-payrolls-data-tempers-rate-hike-bets-202612022315
+https://gvwire.com/2026/12/02/iran-is-hitting-ships-and-us-drones-as-hormuz-fighting-escalates/
 
 Chỉ đánh giá rủi ro cho bot lưới, không phải khuyến nghị mua/bán.
