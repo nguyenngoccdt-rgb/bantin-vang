@@ -1,40 +1,41 @@
-BẢN TIN VÀNG sáng 02/12 (24h tới, đến 06:45 03/12) – RỦI RO 4/5 – NÊN TẮT BOT CẢ 24H TỚI (đến 06:45 03/12)
+BẢN TIN VÀNG tối 02/12 (24h tới, đến 18:45 03/12) – RỦI RO 4/5 – NÊN TẮT BOT CẢ 24H TỚI (đến 18:45 03/12)
 
-Biên độ hôm qua (01/12): ~1,8% (~66$, 3.602–3.668) → 24h tới nguy hiểm ~9% – THỊ TRƯỜNG LOẠN: 5 phiên gần nhất còn 2 ngày biên độ ≥2,5% (25/11 ~4,2%, 27/11 ~3,6%).
+Biên độ hôm qua (01/12): ~1,8% (~66$, 3.602–3.668) → 24h tới nguy hiểm ~9% – THỊ TRƯỜNG LOẠN: 5 phiên gần nhất có 2 ngày biên độ ≥2,5% (25/11 ~4,2%, 27/11 ~3,6%).
 
 Giá vàng & xu hướng:
-01/12 vàng thủng 3.600 phiên Á (đáy ~3.602, có lúc dưới 3.600), hồi lên 3.668 phiên Âu rồi bị bán lại sau JOLTS nóng (7,74 triệu) và ISM 55,4; đóng cửa ~3.605 (−0,5%). D1 giảm mạnh (3 tháng giảm liên tiếp, đáy năm 3.426 ngày 25/11); H4 bị chặn dưới 3.700, đang quay về đáy vùng. DXY lên 104,68 (đỉnh 20 tháng), lợi suất 10 năm 5,05%, 30 năm ~5,35%; Brent ~94,5$ (+4,5%); thị trường gần chắc Fed tăng 25bp ngày 10/12. Vàng Thượng Hải: chưa có dữ liệu.
+Phiên Á 02/12 vàng thủng 3.600, xuống đáy 3.571 (thấp hơn đáy hôm qua ~31$), rồi hồi một mạch ~60$ lên 3.629–3.635 trong phiên Âu nhờ tin Hormuz. Hiện ~3.630 (+0,7% trong ngày), biên độ hôm nay đã ~1,7%. D1 vẫn giảm (3 tháng giảm liên tiếp, đáy năm 3.426 ngày 25/11); H4 đi ngang 3.570–3.670, dưới 3.700. DXY 104,7 (gần đỉnh 21 tháng), lợi suất 10 năm 5,05%, 30 năm: chưa có dữ liệu mới; Brent ~95–96$ (+1,2%); thị trường định giá ~88% Fed tăng 25bp ngày 10/12, ~12% tăng 50bp. USD/JPY 161,4, sát vùng Nhật can thiệp. Vàng Thượng Hải: chưa có dữ liệu.
 
-CẢN & HỖ TRỢ (tính từ ~3.605)
-Kháng cự 2: 3.700 (+95$, đỉnh 30/11, Fibo 38,2%) – phá lên → 3.785 (thêm ~85$), rổ SELL vượt sức chịu
-Kháng cự 1: 3.668 (+63$, đỉnh 01/12) – phá → 3.700, chạy một mạch từ giá hiện tại đã ~95$, rổ SELL tới tầng 10
-Giá hiện tại: ~3.605
-Hỗ trợ 1: 3.594–3.600 (−5 đến −11$, số tròn, đã giữ 2 lần trong 48h) – thủng → 3.513–3.521 (~80$ một mạch), rổ BUY vượt tầng 10, dễ cháy
-Hỗ trợ 2: 3.513–3.521 (−85$, đóng cửa 20/11) – thủng → 3.426 (thêm ~90$)
-Hỗ trợ 3: 3.426 (−180$, đáy năm 25/11)
-Kịch bản nguy hiểm nhất: giá đang nằm ngay trên 3.600; ADP 20:15 02/12 mạnh + lợi suất 10 năm vượt 5,1% → thủng 3.594 rơi một mạch về 3.520. Ngược lại: Iran tấn công thật tàu dầu/cảng dầu vùng Vịnh → vàng giật qua 3.668 lên 3.700, có thể xảy ra bất kỳ giờ nào, kể cả phiên Á.
+CẢN & HỖ TRỢ (tính từ ~3.630)
+Kháng cự 2: 3.700 (+70$, đỉnh 30/11) – phá lên → 3.785 (thêm ~85$), rổ SELL vượt sức chịu
+Kháng cự 1: 3.668 (+38$, đỉnh 01/12) – phá → 3.700, từ giá hiện tại đã ~70$ một mạch, rổ SELL quá tầng 10
+Giá hiện tại: ~3.630
+Hỗ trợ 1: 3.600 (−30$, số tròn) – thủng → 3.571 (thêm ~30$, tổng ~60$), rổ BUY tới tầng 10
+Hỗ trợ 2: 3.571 (−59$, đáy 02/12) – thủng → 3.513–3.521 (~110$ một mạch), cháy nếu không hồi
+Hỗ trợ 3: 3.513–3.521 (−115$, đóng cửa 20/11) – thủng → 3.426 đáy năm (thêm ~90$)
+Kịch bản nguy hiểm nhất: ADP 20:15 02/12 mạnh + lợi suất vượt 5,1% → vàng mất 3.600, test lại 3.571, thủng là rơi một mạch về 3.520. Ngược lại: tàu dầu trúng mìn được xác nhận/Mỹ đánh Iran, hoặc Nhật can thiệp đồng yên làm USD rơi → vàng giật qua 3.668 lên 3.700, có thể xảy ra bất kỳ giờ nào kể cả phiên Á.
 
 LỊCH 24H TỚI
 20:15 02/12 – ADP việc làm tháng 11 (dự báo ~80 nghìn) – ⚠️ bot không né
 22:30 02/12 – Tồn kho dầu EIA – ⚠️ bot không né
-Phát biểu Fed: chưa thấy lịch (đang giai đoạn im lặng trước họp 08–09/12)
-Cả ngày – tin Hormuz/Iran/Houthi bất ngờ – ⚠️ bot không né
-Xa hơn: 20:30 03/12 đơn xin trợ cấp thất nghiệp, 22:00 03/12 ISM dịch vụ – ⚠️ bot không né; 20:30 04/12 NFP (dự báo 85–90 nghìn) – bot tự né; ~04:57 05/12 đóng phiên cuối tuần – bot tự né; 02:00 10/12 FOMC (gần chắc tăng 25bp) – bot tự né.
+Sau 04:00 03/12 – KQKD Salesforce, Snowflake (ảnh hưởng nhỏ) – ⚠️ bot không né
+Phát biểu Fed: không có (giai đoạn im lặng trước họp 08–09/12)
+Cả ngày – tin Iran/Hormuz/Houthi, can thiệp đồng yên bất ngờ – ⚠️ bot không né
+Xa hơn: 19:30 03/12 Challenger, 20:30 03/12 trợ cấp thất nghiệp, 22:00 03/12 ISM dịch vụ – ⚠️ bot không né; 20:30 04/12 NFP – bot tự né; ~04:57 05/12 đóng phiên cuối tuần – bot tự né; 02:00 10/12 FOMC – bot tự né.
 
 Địa chính trị (24h qua):
-– Chủ tịch Quốc hội kiêm trưởng đoàn đàm phán Iran Qalibaf dọa tấn công dầu trên tàu, cảng xuất khẩu và đường ống vùng Vịnh nếu Mỹ tiếp tục chặn dầu Iran; dầu tăng ~5%.
-– IRGC nói 3 tàu dầu trúng mìn ngoài khơi Oman; UKMTO chưa xác nhận.
-– Houthi bắn 2 tên lửa hành trình vào Riyadh và 6 drone vào miền Đông Ả Rập Xê Út, đều bị đánh chặn.
-– Đàm phán Mỹ–Iran vẫn bế tắc, không có hạn chót mới.
+– Trump nói Mỹ không còn tìm thỏa thuận với Iran, giữ phong tỏa cảng Iran "bao lâu cũng được"; quan chức Mỹ nói tấn công Iran vẫn nằm trên bàn.
+– IRGC nói 2 tàu dầu trúng mìn, bốc cháy ở eo Hormuz (chưa xác nhận độc lập); Iran nói có kế hoạch "cụ thể" phá phong tỏa, không mở lại Hormuz khi còn phong tỏa.
+– Houthi bắn tên lửa vào Jazan (Ả Rập Xê Út), bị đánh chặn.
+– Nga–Ukraine: Ngoại trưởng Rubio cảnh báo nguy cơ chiến tranh lan rộng tăng.
 
-Lý do: quy tắc loạn vẫn kích hoạt (25/11 và 27/11 ≥2,5% trong 5 phiên); giá sát hỗ trợ 3.600, thủng là có khoảng trống ~80$ tới 3.520; tối nay có ADP bot không né, Iran leo thang đe dọa cơ sở dầu.
-Chạy lại khi: hết loạn (sau khi 25/11 rời khung 5 phiên, sớm nhất từ 03/12 nếu 02/12 biên độ <2,5%), có 1 ngày đóng biên độ <1,5% và giá giữ trên 3.594, không có vụ tấn công thật ở Vịnh.
+Lý do: quy tắc loạn vẫn kích hoạt (25/11, 27/11 ≥2,5% trong 5 phiên); hôm nay đã có nhịp hồi ~60$ một mạch 3.571→3.630; ADP tối nay bot không né, Iran–Mỹ leo thang lời lẽ, tin mìn ở Hormuz.
+Chạy lại khi: 25/11 rời khung 5 phiên (từ sáng 03/12) nếu 02/12 đóng biên độ <2,5%, có 1 ngày đóng biên độ <1,5%, giá giữ trên 3.571–3.600 và không có tấn công thật ở Vịnh.
 
 Nguồn:
-https://www.tradingnews.com/news/gold-xau-usd-stalls-at-3630-under-3700-as-yields-hit-5-3785-usd-target-still-in-play
+https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---2nd-december-2026
+https://www.mitrade.com/au/insights/commodity-analysis/gold-price/gold-price-holds-above-3600
+https://www.iux24.com/news/gold-prices-fall-as-the-us-dollar-strengthens-and-investors-await-key-labor-data-20261202/
+https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/
 https://tradingeconomics.com/commodity/gold
-https://finance.biggo.com/news/fd334f9e-f6ad-4f9a-a4ff-abef2929a61a
-https://thecompanychronicle.com/story/stocks-close-sp500-up-0-8-percent-nasdaq-1-3-percent-10-year-yield-tops-5-percent-december-1-2026
-https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913
 
 Chỉ đánh giá rủi ro cho bot lưới, không phải khuyến nghị mua/bán.
