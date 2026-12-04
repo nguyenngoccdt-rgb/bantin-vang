@@ -1,40 +1,11 @@
-BẢN TIN VÀNG sáng 04/12 (24h tới, đến 06:45 05/12) – RỦI RO 5/5 – NÊN TẮT BOT CẢ 24H TỚI (đến 06:45 05/12)
+🚨 TIN KHẨN 14:20 04/12 – Vàng sập ~85$ phiên Á vì cú bán tháo cổ phiếu AI (OpenAI)
 
-Biên độ hôm qua (03/12): ~3,7% (~140$, 3.638–3.778) → 24h tới nguy hiểm ~26% – THỊ TRƯỜNG LOẠN: (1) ngày đóng gần nhất ≥3%; (2) 3 ngày ≥2,5% trong 5 phiên (27/11, 02/12, 03/12); (4) 24h qua tăng ~140$ một mạch.
-
-Giá & xu hướng:
-03/12 tăng từ 3.638 (phiên Á) lên ~3.778 (phiên Mỹ) nhờ Bitcoin sập 11% và tin Hormuz, rồi lùi về ~3.733 khi ISM dịch vụ mạnh (55,8). Đầu phiên Á 04/12 ~3.730. H4 tăng, D1 vẫn giảm (đáy 15 tháng ~3.430–3.454 ngày 25/11).
-DXY ~105,1; lợi suất 10 năm ~5,10%, 30 năm ~5,43%; Brent ~93$. ~91% khả năng Fed tăng 25bp ngày 10/12. USD/JPY ~160,9, sát vùng can thiệp. Thượng Hải: chưa có dữ liệu.
-
-CẢN & HỖ TRỢ (từ ~3.730)
-Kháng cự 2: 3.870 (+140$) – phá → 3.900+, rổ SELL quá sức chịu
-Kháng cự 1: 3.760–3.778 (+30–48$, MA20 ngày + đỉnh 03/12) – phá → 3.820–3.870 (~60–110$ một mạch), quá sức chịu
-Giá hiện tại: ~3.730
-Hỗ trợ 1: 3.700 (−30$) – thủng → 3.660–3.680 (~40–60$), rổ BUY tới tầng 9–10
-Hỗ trợ 2: 3.660–3.680 (−55$) – thủng → 3.638 rồi 3.600 (~130$ tổng), quá sức chịu
-Hỗ trợ 3: 3.600 (−130$) – thủng → 3.500 (hỗ trợ chính)
-Kịch bản nguy hiểm nhất: NFP 20:30 04/12 mạnh + lợi suất vượt 5,1% → vàng xả cả nhịp tăng hôm qua, rơi một mạch 3.730→3.640 (~90$) sau khi bot mở khóa. NFP yếu hoặc tin Iran → giật qua 3.778 lên 3.820+. Trước giờ đóng tuần thanh khoản mỏng.
-
-LỊCH 24H TỚI
-Cả ngày 04/12 – Thủ tướng Pakistan thăm Iran (Pakistan, Qatar đang hòa giải Mỹ–Iran) – ⚠️ bot không né
-Cả ngày – tin Hormuz/Israel–Iran, phát ngôn Trump – ⚠️ bot không né
-19:00 04/12 – bot ngừng mở rổ trước NFP – bot tự né
-20:30 04/12 – NFP tháng 11 (dự báo ~90k, thất nghiệp 4,1%) – bot tự né, nhưng sau khi mở khóa giá có thể chạy tiếp cả đêm ⚠️
-~04:57 05/12 – đóng phiên cuối tuần – bot tự né
-Xa hơn: 02:00 10/12 quyết định lãi suất Fed (dự kiến tăng 25bp) – bot tự né.
-
-Địa chính trị (24h qua):
-– IRGC nói thêm tàu dầu trúng mìn ở Hormuz, bắn hạ drone Mỹ; Iran thề phá phong tỏa.
-– Trump: Mỹ có thể kết thúc xung đột với Iran "rất nhanh", trước đó nói không cần thỏa thuận nữa.
-– Mảnh tên lửa Houthi rơi trúng tòa nhà ở Riyadh.
-
-Lý do: thỏa 3/4 điều kiện loạn; hôm qua chạy ~140$ một chiều; NFP ngay trước phiên đóng tuần.
-Chạy lại khi: có 1 ngày biên độ <1,5% và giá đi ngang trên 3.680; xem lại ở bản tin sáng 07/12.
-
-Nguồn:
-https://www.kitco.com/news/article/2026-12-03/gold-surges-above-3750-silver-rallies-us-jobless-claims-fall-kitco-am
-https://investinglive.com/news/investinglive-americas-fx-news-wrap-3-dec-bitcoin-breaks-november-low-as-u-s-stocks-rebound/
-https://www.newsquawk.com/headlines/newsquawk-european-market-wrap---3rd-december-2026
-https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/
+- Sáng 04/12 WSJ đưa tin OpenAI hụt ~20% so với mục tiêu doanh thu nội bộ quý 4 → Nasdaq futures −2,6%, KOSPI −5%, Bitcoin về đáy 2 năm, bạc −5%. Vàng bị xả theo, khoảng 11:30–13:15 giờ VN rơi một mạch.
+- Vàng: từ ~3.730 đầu phiên Á xuống ~3.645–3.650 lúc ~13:15 (−2,3%, ≈ −85$ một chiều, riêng ~1 giờ cuối ≈ −45$). Đã thủng hỗ trợ 3.700 và 3.660–3.680, đang dò 3.638 (đáy 03/12).
+- Bot lưới: rổ BUY nguy hiểm nhất – thủng 3.638 có thể xuống 3.600 (thêm ~45$). Giữ bot TẮT, không mở rổ mới cả hôm nay; tối nay 20:30 có NFP, giá có thể giật mạnh cả hai chiều đến đóng phiên cuối tuần (~04:57 05/12). Xem lại ở bản tin sáng 07/12.
+- Nguồn:
+https://www.newsquawk.com/headlines/newsquawk-daily-european-opening-news---4th-december-2026
+https://ua.news/en/dovkolo-svitu/zoloto-podeshevshalo-na-2-25-do-3650-dolariv-za-untsiiu-anadolu-agency
+https://longbridge.com/en/news/307704447
 
 Chỉ đánh giá rủi ro cho bot lưới, không phải khuyến nghị mua/bán.
