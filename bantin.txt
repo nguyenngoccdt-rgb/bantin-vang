@@ -1,42 +1,41 @@
-BẢN TIN VÀNG sáng 05/12 (24h tới, đến 06:45 06/12) – RỦI RO 4/5 – NÊN TẮT BOT CẢ 24H TỚI (đến 06:45 06/12), giữ tắt qua giờ mở cửa ~06:00 07/12
+BẢN TIN VÀNG tối 05/12 (24h tới, đến 18:45 06/12) – RỦI RO 4/5 – NÊN TẮT BOT CẢ 24H TỚI (đến 18:45 06/12), giữ tắt qua giờ mở cửa ~06:00 07/12 và phiên Á 07/12
 
-Biên độ hôm qua (04/12): ~4,5% (~167$) → ngày giao dịch kế tiếp nguy hiểm ~26% – THỊ TRƯỜNG LOẠN: (1) ngày đóng gần nhất ≥3%; (2) ≥2 ngày ≥2,5% trong 5 phiên (03/12, 04/12); (4) 24h qua có nhịp ~125$ một chiều xuống rồi ~165$ một chiều lên.
+Biên độ hôm qua (04/12): ~4,5% (~167$) → ngày giao dịch kế tiếp nguy hiểm ~26% – THỊ TRƯỜNG LOẠN: (1) ngày đóng gần nhất ≥3%; (2) ≥2 ngày ≥2,5% trong 5 phiên (03/12, 04/12); (4) có nhịp ~125$ một chiều xuống rồi ~165$ một chiều lên ngày 04/12.
 
-Thị trường đóng cửa cuối tuần từ ~04:57 05/12 đến ~06:00 07/12, bot không giao dịch trong 24h tới. Rủi ro thật nằm ở GAP mở cửa sáng thứ Hai và phiên Á 07/12.
+Thị trường đóng cửa từ ~04:57 05/12 đến ~06:00 07/12, bot không giao dịch trong 24h tới. Rủi ro thật là GAP mở cửa sáng thứ Hai 07/12: tin Hormuz cuối tuần nóng lên rõ rệt so với sáng nay.
 
 Giá & xu hướng:
-04/12 vàng rơi về đáy ~3.630 trước NFP, NFP âm (−6.000, thất nghiệp 4,0%) làm vàng bật một mạch lên ~3.795 lúc đóng cửa tuần (+1,7% ngày, +2,7–6% tuần tùy nguồn). H4 đảo lên mạnh; D1 vẫn trong xu hướng giảm từ tháng 10, chưa lấy lại đường 20 ngày.
-DXY ~104,8 (giảm), lợi suất 10 năm ~5,0% (−9 điểm), 30 năm chưa có dữ liệu. Fed: ~95% khả năng tăng 25bp ngày 10/12. Dầu, Thượng Hải: chưa có dữ liệu mới.
+Vàng đóng tuần ~3.795 sau khi rơi về ~3.630 trước NFP rồi bật một mạch ~165$ sau NFP âm. H4 đảo lên mạnh; D1 vẫn trong xu hướng giảm từ tháng 10. DXY ~104,8, lợi suất 10 năm ~5,0%; Fed gần như chắc tăng 25bp ngày 10/12. Dầu, 30 năm, Thượng Hải: chưa có dữ liệu mới (thị trường nghỉ).
 
 CẢN & HỖ TRỢ (từ ~3.795 giá đóng tuần)
-Kháng cự 2: 3.870 (+75$, đáy 30/10) – phá → 3.900–3.955 (MA50), rổ SELL quá sức chịu
-Kháng cự 1: 3.800 (+5$, số tròn, sát giá) – gap/vượt lên mở cửa 07/12 có thể chạy thẳng 3.870 (~75$ một mạch), quá 58$
+Kháng cự 2: 3.870 (+75$, đáy 30/10) – phá → 3.900–3.955, rổ SELL quá sức chịu
+Kháng cự 1: 3.800 (+5$, số tròn, sát giá) – gap lên mở cửa 07/12 có thể chạy thẳng 3.870 (~75$ một mạch), quá 58$
 Giá hiện tại: ~3.795
 Hỗ trợ 1: 3.754–3.775 (−20 đến −40$, đỉnh 03/12) – thủng → 3.700 (~95$ từ giá đóng), rổ BUY quá sức chịu
-Hỗ trợ 2: 3.700 (−95$, mốc "mua khi giảm" của nhiều nhà phân tích) – thủng → 3.630 (đáy 04/12)
+Hỗ trợ 2: 3.700 (−95$, mốc "mua khi giảm") – thủng → 3.630 (đáy 04/12)
 Hỗ trợ 3: 3.570–3.600 (−195 đến −225$, đáy tuần) – thủng → 3.427 (đáy tháng 11)
-Kịch bản nguy hiểm nhất: tin chiến sự cuối tuần (Hormuz, Houthi–Saudi) gây gap mở cửa 06:00 07/12 rồi chạy tiếp một chiều trong phiên Á; hoặc nhịp tăng 165$ chiều 04/12 bị xả ngược về 3.700 khi phố Wall chốt lời trước Fed.
+Kịch bản nguy hiểm nhất: tin Hormuz/F-16 leo thang thêm trong ngày 06/12 → gap tăng lúc 06:00 07/12 rồi chạy tiếp lên 3.870 trong phiên Á, rổ SELL bị kéo nhiều tầng; ngược lại nếu Islamabad chốt được đàm phán, vàng có thể gap giảm về 3.700.
 
 LỊCH 24H TỚI
-05/12–06/12 – thị trường đóng cửa, không có lịch kinh tế đáng kể – bot không giao dịch
-Cả cuối tuần – tin chiến sự Iran/Hormuz, Houthi, tuyên bố Trump – ⚠️ bot không né, rủi ro gap
+05/12–06/12 – thị trường đóng cửa, không có lịch kinh tế – bot không giao dịch
+Cả cuối tuần – tin Iran/Hormuz, tuyên bố Trump, đàm phán Islamabad – ⚠️ bot không né, rủi ro gap
 ~06:00 07/12 – mở cửa tuần mới – ⚠️ bot không né gap
 Xa hơn: 02:00 10/12 Fed quyết định lãi suất (gần như chắc tăng 25bp) – bot tự né; 20:30 10/12 CPI Mỹ tháng 11 – bot tự né.
 
 Địa chính trị (24h qua):
-– Tổng thống Iran Pezeshkian nói sẵn sàng đối thoại với Mỹ; Pakistan kêu gọi đàm phán ở Islamabad nhưng chưa có ngày. Iran vẫn giữ đóng Hormuz tới khi đủ 7 điều kiện.
-– Trump nói Israel tấn công Iran lần nữa "là hợp lý" khi có chính phủ mới.
-– Tư lệnh hải quân Syria thiệt mạng trong vụ nghi Houthi tấn công trên đất Saudi – lo ngại chiến tranh lan rộng.
-– Báo Israel đưa tin một F-16 Mỹ rơi gần Hormuz sáng 05/12, nguyên nhân chưa rõ (chưa xác nhận).
+– Vệ binh Cách mạng Iran nói 3 tàu chở dầu trúng thủy lôi ở Hormuz; CENTCOM nói đã phá hủy một xuồng không người lái của Iran đang rải thủy lôi.
+– Sáng 05/12 (giờ GMT) một tàu chở dầu trúng vật thể bay cách Fujairah (UAE) 18 hải lý, đã dập lửa.
+– F-16 Mỹ rơi gần Hormuz: phi công được cứu ngoài khơi Oman; Lầu Năm Góc nghi do tên lửa Iran, Iran nói do F-16 Mỹ bắn nhầm. Iran cũng tuyên bố bắt được một tàu không người lái của Mỹ (chưa xác minh).
+– Trump dọa đánh Iran lần nữa nếu không có thỏa thuận lâu dài; Pakistan mời Mỹ–Iran đàm phán ở Islamabad, Tổng thống Iran hoan nghênh, chưa có ngày.
 
-Lý do: thỏa 3/4 điều kiện loạn; 2 ngày liền chạy 125–167$; giá đóng tuần sát 3.800, cuối tuần có nhiều tin chiến sự dễ gây gap; tuần tới có Fed và CPI.
-Chạy lại khi: có 1 ngày biên độ <1,5% và giá đi ngang trên 3.700; không bật lại trước khi đọc bản tin tối 06/12 (trước giờ mở cửa).
+Lý do chấm điểm:
+Thị trường loạn theo điều kiện (1), (2), (4); cuối tuần lại có leo thang quân sự mới ở Hormuz (thủy lôi, máy bay rơi) nên khả năng gap và nhịp chạy 60$+ ngay phiên Á 07/12 cao. Không lên 5/5 vì thị trường đang đóng, chưa có giá thật.
+Chạy lại khi: sau mở cửa 07/12 giá không gap lớn (<20$), có ít nhất 1 ngày biên độ <1,5% và giá đi ngang trên 3.700; và vẫn tắt quanh Fed 10/12.
 
 Nguồn:
+https://www.iranintl.com/en/liveblog/202612052272
+https://thebostonreport.com/2026/12/05/morning-briefing-december-5-2026
 https://www.kitco.com/news/article/2026-12-04/wall-street-abandons-bearish-bias-after-gold-flirts-3800-main-street
-https://finscans.com/news/2026/12/04/gold-rallies-to-3753-as-us-payrolls-shrink-by-6k-in-november
-https://tradingeconomics.com/commodity/gold
-https://www.yahoo.com/news/politics/articles/iranian-president-says-tehran-welcomes-181409459.html
-https://www.wsiu.org/2026-12-04/fears-grow-that-iran-war-is-expanding-after-syrian-officers-killed-in-saudi-arabia
+https://www.letemps.ch/en/world/middle-east/live-middle-east-attacks-in-and-around-the-strait-of-hormuz-at-their-highest-since-the-start-of-the-war-between-iran-and-the-united-states
 
 Chỉ đánh giá rủi ro cho bot lưới, không phải khuyến nghị mua/bán.
