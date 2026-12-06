@@ -1,39 +1,41 @@
-BẢN TIN VÀNG tối 06/12 (24h tới, đến 18:45 07/12) – RỦI RO 4/5 – NÊN TẮT BOT CẢ 24H TỚI (đến 18:45 07/12)
+BẢN TIN VÀNG sáng 07/12 (24h tới, đến 06:45 08/12) – RỦI RO 4/5 – NÊN TẮT BOT CẢ 24H TỚI (đến 06:45 08/12)
 
 Biên độ phiên gần nhất (04/12): ~4,4% (~166$) → 24h tới nguy hiểm ~26% – THỊ TRƯỜNG LOẠN: (1) ngày đóng gần nhất ≥3%; (2) 2 ngày ≥2,5% trong 5 phiên (03/12, 04/12).
 
 Giá & xu hướng:
-Thị trường đóng đến ~06:00 07/12, rủi ro chính là gap mở cửa và phiên Á. Vàng đóng tuần ~3.795; ngày 04/12 thấp 3.631, cao ~3.797; đáy tuần 3.570. H4 hồi mạnh nhưng D1 vẫn trong kênh giảm từ tháng 10. Fed gần như chắc tăng 25bp, USD gần đỉnh 21 tháng. Lợi suất, dầu, Thượng Hải: chưa có dữ liệu mới cuối tuần.
+Vàng đóng tuần 3.794,6; giá tham chiếu cuối tuần ~3.789–3.793, mở cửa 06:00 07/12 chưa thấy gap lớn (chưa có dữ liệu giá phiên Á). Tuần trước tăng gần 4% nhưng vẫn giảm >12% từ đầu năm. H4 hồi mạnh, D1 vẫn trong kênh giảm từ tháng 10. DXY 104,95 (tăng 6 tuần liền), lợi suất 10 năm 5,02%, 30 năm 5,37%, Brent 91,6$. Thị trường gần như chắc Fed TĂNG 25bp ngày 09/12 (giờ Mỹ). Thượng Hải: chưa có dữ liệu.
 
-CẢN & HỖ TRỢ (từ 3.795)
-Kháng cự 2: 3.900 (+105$) – phá lên → 3.960, rổ SELL quá sức chịu
-Kháng cự 1: 3.800–3.830 (+5 đến +35$, đỉnh 04/12, giữa kênh giảm) – vượt 3.830 → 3.900 (~105$ một mạch), rổ SELL có thể hết tầng
-Giá hiện tại: ~3.795
-Hỗ trợ 1: 3.700 (−95$) – trên đường xuống không có hỗ trợ mạnh, rơi một mạch ~95$ là rổ BUY quá sức chịu
-Hỗ trợ 2: 3.631–3.654 (−140 đến −165$, đáy 04/12) – thủng → 3.570 (thêm ~70$)
-Hỗ trợ 3: 3.570 (−225$, đáy tuần) – thủng → 3.500, rồi đáy tháng 11 ~3.427
-Kịch bản nguy hiểm nhất: giá thất bại ở 3.786–3.800 (Fibo 38,2%) rồi rơi thẳng về 3.700 trong phiên Á 07/12 như sáng 04/12 (sập ~85$). Ngược lại, tin Hormuz xấu có thể làm gap tăng qua 3.830.
+CẢN & HỖ TRỢ (từ ~3.792)
+Kháng cự 2: 3.870 (+78$, đỉnh sóng hồi gần nhất) – phá lên → 3.900–4.000, rổ SELL quá sức chịu
+Kháng cự 1: 3.800–3.830 (+8 đến +38$, đỉnh 04/12, vùng nhiều người canh) – vượt 3.830 → 3.870 (~40$), nếu chạy liền lên 3.870 thì rổ SELL sát ngưỡng 58$
+Giá hiện tại: ~3.792
+Hỗ trợ 1: 3.778 (−14$) rồi 3.700–3.716 (−80$, pivot) – thủng 3.778 → 3.700 (~80$ một mạch), rổ BUY quá sức chịu
+Hỗ trợ 2: 3.620–3.631 (−165$, đáy 04/12) – thủng → 3.570 (thêm ~55$)
+Hỗ trợ 3: 3.507 (−285$, đáy sóng) – thủng → 3.426 (đáy tháng 11)
+Kịch bản nguy hiểm nhất: giá bị từ chối ở 3.800 rồi rơi thẳng về 3.700 trong phiên Á/Âu 07/12 (giống cú sập ~85$ sáng 04/12). Ngược lại, tin Hormuz/Saudi xấu đi có thể đẩy giá vượt 3.830 lên 3.870 một mạch.
 
 LỊCH 24H TỚI
-06:00 07/12 – mở cửa tuần mới – ⚠️ bot không né gap
 06:50 07/12 – GDP quý 3 Nhật (điều chỉnh) – ⚠️ bot không né (nhỏ)
 14:00 07/12 – Đơn hàng nhà máy Đức – ⚠️ bot không né (nhỏ)
 17:00 07/12 – GDP quý 3 khu vực euro – ⚠️ bot không né (nhỏ)
-Cả ngày – tin Iran/Hormuz, phát biểu Trump – ⚠️ bot không né
+Cả ngày – tin Iran/Hormuz/Saudi, phát biểu Trump – ⚠️ bot không né
+Fed đang trong thời gian im lặng trước họp, không có phát biểu quan chức Fed.
 Xa hơn: 01:00 09/12 đấu giá trái phiếu 10 năm Mỹ – ⚠️ bot không né; 02:00 10/12 Fed quyết định lãi suất + họp báo Warsh – bot tự né; 20:30 10/12 CPI Mỹ – bot tự né; 11/12 hạn chót ngân sách chính phủ Mỹ – ⚠️ bot không né.
 
 Địa chính trị (24h qua):
-– Chưa có diễn biến lớn mới sau vụ IRGC nói 5 tàu dầu nổ, cháy ở Hormuz (05/12), nguyên nhân chưa xác minh. Mỹ vẫn điều tra vụ F-16 rơi gần Hormuz (04/12).
-– Ngoại trưởng Iran Araghchi tại Doha: còn sẵn sàng ngoại giao nếu Mỹ "nghiêm túc". Trump từ 01/12 nói không thật sự tìm thỏa thuận. Không có hạn chót hay tuyên bố "sắp công bố".
+– Liên quân do Saudi dẫn đầu nói một vật thể bay trúng tòa văn phòng ở Riyadh (không thương vong): chiến sự lan sang Saudi.
+– Iran nói thêm 6 tàu dầu nổ, cháy khi đi qua Hormuz; Iran vẫn tuyên bố eo biển đóng tới khi đủ 7 điều kiện.
+– Ngoại trưởng 6 nước họp ở Doha kêu gọi tăng ngoại giao; Araghchi nói Vùng Vịnh cần "cơ chế an ninh tập thể mới". Chưa có hạn chót hay tuyên bố "sắp công bố".
 
 Lý do chấm điểm:
-Vẫn LOẠN theo (1), (2): tuần qua có ngày chạy 166$ và nhịp sập 85$ phiên Á. Sau ngày >3% thì ~26% ngày kế nguy hiểm, cộng gap đầu tuần, Hormuz căng, tuần Fed. Chưa 5/5 vì cuối tuần không có tin đột biến mới.
-Chạy lại khi: mở cửa 07/12 không gap lớn (<20$), có 1 ngày biên độ <1,5% và giá đi ngang trên 3.700; vẫn tắt quanh Fed 02:00 10/12 và CPI 20:30 10/12.
+Vẫn LOẠN theo (1), (2): tuần trước có ngày chạy 166$ và nhịp sập 85$ phiên Á. Sau ngày >3% thì ~26% ngày kế nguy hiểm; Hormuz leo thang (Riyadh trúng tên lửa) trước tuần Fed tăng lãi. Chưa 5/5 vì mở cửa tuần chưa gap lớn và hôm nay lịch tin Mỹ trống.
+Chạy lại khi: có 1 ngày biên độ <1,5% và giá đi ngang trên 3.700; dù vậy vẫn tắt quanh Fed 02:00 10/12 và CPI 20:30 10/12.
 
 Nguồn:
-https://www.kitco.com/news/article/2026-12-04/wall-street-abandons-bearish-bias-after-gold-flirts-3800-main-street
-https://www.fxstreet.com/analysis/gold-weekly-forecast-fed-policy-decision-us-cpi-to-dictate-direction-into-year-end-202612041433
-https://nordfx.com/market-news/forex-cryptocurrency-forecast-december-07-11-2026
-https://www.nationthailand.com/news/world/40074334
+https://peterlewismoneytalk.substack.com/p/peters-asian-business-and-finance-130
+https://www.forexpulse.io/weekend-gold
+https://roboforex.com/beginners/analytics/forex-forecast/gold/xau-usd-gold-weekly-forecast-2026-12-04/
+https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut
+https://tradingeconomics.com/articles/12042026175734.htm
 
 Chỉ đánh giá rủi ro cho bot lưới, không phải khuyến nghị mua/bán.
