@@ -1,41 +1,41 @@
-BẢN TIN VÀNG sáng 07/12 (24h tới, đến 06:45 08/12) – RỦI RO 4/5 – NÊN TẮT BOT CẢ 24H TỚI (đến 06:45 08/12)
+BẢN TIN VÀNG tối 07/12 (24h tới, đến 18:45 08/12) – RỦI RO 4/5 – NÊN TẮT BOT CẢ 24H TỚI (đến 18:45 08/12)
 
-Biên độ phiên gần nhất (04/12): ~4,4% (~166$) → 24h tới nguy hiểm ~26% – THỊ TRƯỜNG LOẠN: (1) ngày đóng gần nhất ≥3%; (2) 2 ngày ≥2,5% trong 5 phiên (03/12, 04/12).
+Biên độ phiên gần nhất đã đóng (04/12): ~4,4% (~166$) → 24h tới nguy hiểm ~26% – THỊ TRƯỜNG LOẠN: (1) ngày đóng gần nhất ≥3%; (2) 2 ngày ≥2,5% trong 5 phiên (03/12, 04/12); thêm (4) sáng nay vàng rơi ~70$ gần như một mạch.
 
-Giá & xu hướng:
-Vàng đóng tuần 3.794,6; giá tham chiếu cuối tuần ~3.789–3.793, mở cửa 06:00 07/12 chưa thấy gap lớn (chưa có dữ liệu giá phiên Á). Tuần trước tăng gần 4% nhưng vẫn giảm >12% từ đầu năm. H4 hồi mạnh, D1 vẫn trong kênh giảm từ tháng 10. DXY 104,95 (tăng 6 tuần liền), lợi suất 10 năm 5,02%, 30 năm 5,37%, Brent 91,6$. Thị trường gần như chắc Fed TĂNG 25bp ngày 09/12 (giờ Mỹ). Thượng Hải: chưa có dữ liệu.
+Giá & xu hướng 24h qua:
+Mở tuần vàng vọt lên ~3.822–3.825 (cao nhất từ 18/11) rồi bị bán mạnh về ~3.750–3.755 ngay trong phiên Á sáng 07/12 (~70$). Chiều nay giá quanh 3.765–3.770, giảm ~0,7% so với đóng tuần 3.794. H4: đỉnh hồi bị từ chối ở 3.825; D1 vẫn kênh giảm từ tháng 10. USD vững (DXY quanh 105, cao nhất năm 105,31 ngày 04/12), Brent ~93$. Thị trường định giá ~95% Fed TĂNG 25bp. Lợi suất 10/30 năm hôm nay: chưa có dữ liệu mới (cuối tuần 5,02%/5,37%). Thượng Hải: chưa có dữ liệu.
 
-CẢN & HỖ TRỢ (từ ~3.792)
-Kháng cự 2: 3.870 (+78$, đỉnh sóng hồi gần nhất) – phá lên → 3.900–4.000, rổ SELL quá sức chịu
-Kháng cự 1: 3.800–3.830 (+8 đến +38$, đỉnh 04/12, vùng nhiều người canh) – vượt 3.830 → 3.870 (~40$), nếu chạy liền lên 3.870 thì rổ SELL sát ngưỡng 58$
-Giá hiện tại: ~3.792
-Hỗ trợ 1: 3.778 (−14$) rồi 3.700–3.716 (−80$, pivot) – thủng 3.778 → 3.700 (~80$ một mạch), rổ BUY quá sức chịu
-Hỗ trợ 2: 3.620–3.631 (−165$, đáy 04/12) – thủng → 3.570 (thêm ~55$)
-Hỗ trợ 3: 3.507 (−285$, đáy sóng) – thủng → 3.426 (đáy tháng 11)
-Kịch bản nguy hiểm nhất: giá bị từ chối ở 3.800 rồi rơi thẳng về 3.700 trong phiên Á/Âu 07/12 (giống cú sập ~85$ sáng 04/12). Ngược lại, tin Hormuz/Saudi xấu đi có thể đẩy giá vượt 3.830 lên 3.870 một mạch.
+CẢN & HỖ TRỢ (từ ~3.767)
+Kháng cự 2: 3.900–3.912 (+135$, Fibo 38,2%) – phá lên → 3.950–4.000
+Kháng cự 1: 3.800 rồi 3.822–3.825 (+33 đến +58$, đỉnh sáng nay) – vượt 3.825 → 3.870–3.900 (thêm ~50–75$), rổ SELL quá sức chịu
+Giá hiện tại: ~3.767
+Hỗ trợ 1: 3.750–3.755 (−15$, đáy sáng nay) – thủng → 3.725–3.700 (~50$ một mạch), rổ BUY sát ngưỡng 58$
+Hỗ trợ 2: 3.700–3.710 (−60$, số tròn) – thủng → 3.666 rồi 3.600 (~100$), rổ BUY cháy
+Hỗ trợ 3: 3.570 (−195$, đáy 02/12) – thủng → 3.515–3.426 (đáy tháng 11)
+Kịch bản nguy hiểm nhất cho bot: thủng 3.750 trong phiên Mỹ đêm 07/12 hoặc phiên Á 08/12 rồi rơi thẳng về 3.700 (lặp lại cú rơi 70$ sáng nay). Ngược lại, nếu Mỹ chấp nhận đề xuất của Iran hoặc Hormuz leo thang mạnh, giá có thể giật qua 3.825 một mạch.
 
 LỊCH 24H TỚI
-06:50 07/12 – GDP quý 3 Nhật (điều chỉnh) – ⚠️ bot không né (nhỏ)
-14:00 07/12 – Đơn hàng nhà máy Đức – ⚠️ bot không né (nhỏ)
-17:00 07/12 – GDP quý 3 khu vực euro – ⚠️ bot không né (nhỏ)
-Cả ngày – tin Iran/Hormuz/Saudi, phát biểu Trump – ⚠️ bot không né
-Fed đang trong thời gian im lặng trước họp, không có phát biểu quan chức Fed.
-Xa hơn: 01:00 09/12 đấu giá trái phiếu 10 năm Mỹ – ⚠️ bot không né; 02:00 10/12 Fed quyết định lãi suất + họp báo Warsh – bot tự né; 20:30 10/12 CPI Mỹ – bot tự né; 11/12 hạn chót ngân sách chính phủ Mỹ – ⚠️ bot không né.
+Tối 07/12 – Thống đốc BoE Bailey phát biểu (chưa rõ giờ) – ⚠️ bot không né (nhỏ)
+07:30 08/12 – NAB niềm tin kinh doanh Úc – ⚠️ bot không né (nhỏ)
+10:00 08/12 – Cán cân thương mại Trung Quốc tháng 11 – ⚠️ bot không né
+10:30 08/12 – RBA quyết định lãi suất, 11:30 họp báo – ⚠️ bot không né
+Cả ngày – phản hồi của Mỹ với đề xuất Iran, tin Hormuz, phát biểu Trump – ⚠️ bot không né
+Fed đang im lặng trước họp, không có phát biểu quan chức Fed.
+Xa hơn: 01:00 09/12 đấu giá trái phiếu 10 năm Mỹ – ⚠️ bot không né; 08:30 09/12 CPI Trung Quốc; 02:00 10/12 Fed quyết định lãi suất + 02:30 họp báo Warsh – bot tự né; 20:30 10/12 CPI Mỹ – bot tự né; 11/12 hạn chót ngân sách Mỹ – ⚠️ bot không né.
 
 Địa chính trị (24h qua):
-– Liên quân do Saudi dẫn đầu nói một vật thể bay trúng tòa văn phòng ở Riyadh (không thương vong): chiến sự lan sang Saudi.
-– Iran nói thêm 6 tàu dầu nổ, cháy khi đi qua Hormuz; Iran vẫn tuyên bố eo biển đóng tới khi đủ 7 điều kiện.
-– Ngoại trưởng 6 nước họp ở Doha kêu gọi tăng ngoại giao; Araghchi nói Vùng Vịnh cần "cơ chế an ninh tập thể mới". Chưa có hạn chót hay tuyên bố "sắp công bố".
+– Araghchi: Iran mở lại Hormuz ngay ngày thứ 2 nếu Mỹ thực hiện 7 yêu cầu ngày đầu; đang chờ Mỹ trả lời, không có hạn chót. Trump hôm 01/12 nói Mỹ không còn tìm thỏa thuận → rủi ro tin bất ngờ hai chiều.
+– Mỹ bắn vô hiệu tàu dầu M/T Fogas ở vịnh Oman; Iran nói bắn rơi/bắt drone Mỹ gần Qeshm, thêm tàu dầu trúng mìn; tàu bị đánh gần Fujairah/Khor Fakkan (UAE).
 
 Lý do chấm điểm:
-Vẫn LOẠN theo (1), (2): tuần trước có ngày chạy 166$ và nhịp sập 85$ phiên Á. Sau ngày >3% thì ~26% ngày kế nguy hiểm; Hormuz leo thang (Riyadh trúng tên lửa) trước tuần Fed tăng lãi. Chưa 5/5 vì mở cửa tuần chưa gap lớn và hôm nay lịch tin Mỹ trống.
+Vẫn LOẠN: tuần trước có ngày 166$, sáng nay thêm nhịp rơi ~70$ phiên Á không tin. Giá chỉ cách đáy sáng 15$, dưới là khoảng trống tới 3.700. Chưa 5/5 vì lịch tin Mỹ 24h tới trống.
 Chạy lại khi: có 1 ngày biên độ <1,5% và giá đi ngang trên 3.700; dù vậy vẫn tắt quanh Fed 02:00 10/12 và CPI 20:30 10/12.
 
 Nguồn:
-https://peterlewismoneytalk.substack.com/p/peters-asian-business-and-finance-130
-https://www.forexpulse.io/weekend-gold
-https://roboforex.com/beginners/analytics/forex-forecast/gold/xau-usd-gold-weekly-forecast-2026-12-04/
-https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut
-https://tradingeconomics.com/articles/12042026175734.htm
+https://www.ibtimes.com.au/gold-prices-fall-ahead-fed-rate-hike-1879958
+https://www.tmgm.com/en/analysis/market-news/article/forex-today-us-dollar-holds-steady-to-start-critical-fed-week-202612070732
+https://www.fxbrokertrust.com/insights/gold-nears-3750-as-fed-hawks-weigh-safehaven-flows-return
+https://www.tribuneindia.com/news/abbas-araghchi/iran-fm-araghchi-says-tehran-ready-to-reopen-strait-of-hormuz-if-us-implements-demands
+https://www.ndfxbonus.com/2026/12/fed-rate-decision-rba-boc-us-cpi-weekly.html
 
 Chỉ đánh giá rủi ro cho bot lưới, không phải khuyến nghị mua/bán.
