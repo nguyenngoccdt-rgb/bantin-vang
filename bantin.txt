@@ -1,40 +1,38 @@
 BẢN TIN VÀNG tối 07/12 (24h tới, đến 18:45 08/12) – RỦI RO 4/5 – NÊN TẮT BOT CẢ 24H TỚI (đến 18:45 08/12)
 
-Biên độ phiên gần nhất đã đóng (04/12): ~4,4% (~166$) → 24h tới nguy hiểm ~26% – THỊ TRƯỜNG LOẠN: (1) ngày đóng gần nhất ≥3%; (2) 2 ngày ≥2,5% trong 5 phiên (03/12, 04/12); thêm (4) sáng nay vàng rơi ~70$ gần như một mạch.
+Biên độ phiên đóng gần nhất (04/12): ~4,4% (~166$) → 24h tới nguy hiểm ~26% – THỊ TRƯỜNG LOẠN: (1) ngày đóng gần nhất ≥3%; (2) 2 ngày ≥2,5% trong 5 phiên; (4) sáng nay rơi ~70$ gần như một mạch.
 
-Giá & xu hướng 24h qua:
-Mở tuần vàng vọt lên ~3.822–3.825 (cao nhất từ 18/11) rồi bị bán mạnh về ~3.750–3.755 ngay trong phiên Á sáng 07/12 (~70$). Chiều nay giá quanh 3.765–3.770, giảm ~0,7% so với đóng tuần 3.794. H4: đỉnh hồi bị từ chối ở 3.825; D1 vẫn kênh giảm từ tháng 10. USD vững (DXY quanh 105, cao nhất năm 105,31 ngày 04/12), Brent ~93$. Thị trường định giá ~95% Fed TĂNG 25bp. Lợi suất 10/30 năm hôm nay: chưa có dữ liệu mới (cuối tuần 5,02%/5,37%). Thượng Hải: chưa có dữ liệu.
+Giá & xu hướng:
+Mở tuần vàng vọt lên ~3.825 (cao nhất từ 18/11) rồi rơi về ~3.750–3.755 ngay phiên Á sáng 07/12. Chiều nay quanh 3.767, H4 bị từ chối ở đỉnh, D1 vẫn kênh giảm. DXY quanh 105, Brent ~93$, ~95% khả năng Fed TĂNG 25bp. Lợi suất Mỹ, Thượng Hải hôm nay: chưa có dữ liệu.
 
 CẢN & HỖ TRỢ (từ ~3.767)
-Kháng cự 2: 3.900–3.912 (+135$, Fibo 38,2%) – phá lên → 3.950–4.000
-Kháng cự 1: 3.800 rồi 3.822–3.825 (+33 đến +58$, đỉnh sáng nay) – vượt 3.825 → 3.870–3.900 (thêm ~50–75$), rổ SELL quá sức chịu
+Kháng cự 2: 3.900–3.912 (+135$) – phá lên → 3.950–4.000
+Kháng cự 1: 3.800 rồi 3.825 (+33 đến +58$, đỉnh sáng nay) – vượt → 3.870–3.900 (thêm 50–75$), rổ SELL quá sức chịu
 Giá hiện tại: ~3.767
-Hỗ trợ 1: 3.750–3.755 (−15$, đáy sáng nay) – thủng → 3.725–3.700 (~50$ một mạch), rổ BUY sát ngưỡng 58$
-Hỗ trợ 2: 3.700–3.710 (−60$, số tròn) – thủng → 3.666 rồi 3.600 (~100$), rổ BUY cháy
-Hỗ trợ 3: 3.570 (−195$, đáy 02/12) – thủng → 3.515–3.426 (đáy tháng 11)
-Kịch bản nguy hiểm nhất cho bot: thủng 3.750 trong phiên Mỹ đêm 07/12 hoặc phiên Á 08/12 rồi rơi thẳng về 3.700 (lặp lại cú rơi 70$ sáng nay). Ngược lại, nếu Mỹ chấp nhận đề xuất của Iran hoặc Hormuz leo thang mạnh, giá có thể giật qua 3.825 một mạch.
+Hỗ trợ 1: 3.750 (−15$, đáy sáng nay) – thủng → 3.725–3.700 (~50$ một mạch), rổ BUY sát ngưỡng 58$
+Hỗ trợ 2: 3.700 (−67$) – thủng → 3.666 rồi 3.600 (~100$), rổ BUY cháy
+Hỗ trợ 3: 3.570 (−197$, đáy 02/12) – thủng → 3.515–3.426
+Kịch bản nguy hiểm nhất: thủng 3.750 trong phiên Mỹ đêm 07/12 hoặc phiên Á 08/12 rồi rơi thẳng về 3.700. Ngược lại, tin Mỹ–Iran bất ngờ có thể giật giá qua 3.825 một mạch.
 
 LỊCH 24H TỚI
-Tối 07/12 – Thống đốc BoE Bailey phát biểu (chưa rõ giờ) – ⚠️ bot không né (nhỏ)
-07:30 08/12 – NAB niềm tin kinh doanh Úc – ⚠️ bot không né (nhỏ)
-10:00 08/12 – Cán cân thương mại Trung Quốc tháng 11 – ⚠️ bot không né
-10:30 08/12 – RBA quyết định lãi suất, 11:30 họp báo – ⚠️ bot không né
-Cả ngày – phản hồi của Mỹ với đề xuất Iran, tin Hormuz, phát biểu Trump – ⚠️ bot không né
-Fed đang im lặng trước họp, không có phát biểu quan chức Fed.
-Xa hơn: 01:00 09/12 đấu giá trái phiếu 10 năm Mỹ – ⚠️ bot không né; 08:30 09/12 CPI Trung Quốc; 02:00 10/12 Fed quyết định lãi suất + 02:30 họp báo Warsh – bot tự né; 20:30 10/12 CPI Mỹ – bot tự né; 11/12 hạn chót ngân sách Mỹ – ⚠️ bot không né.
+07:30 08/12 – NAB Úc – ⚠️ bot không né (nhỏ)
+10:00 08/12 – Thương mại Trung Quốc T11 – ⚠️ bot không né
+10:30 08/12 – RBA lãi suất, 11:30 họp báo – ⚠️ bot không né
+Cả ngày – phản hồi Mỹ với đề xuất Iran, Hormuz, Trump – ⚠️ bot không né
+Fed đang im lặng trước họp.
+Xa hơn: 01:00 09/12 đấu giá TP 10 năm Mỹ – ⚠️ không né; 02:00 10/12 Fed + 02:30 họp báo Warsh – bot tự né; 20:30 10/12 CPI Mỹ – bot tự né; 11/12 hạn chót ngân sách Mỹ – ⚠️ không né.
 
 Địa chính trị (24h qua):
-– Araghchi: Iran mở lại Hormuz ngay ngày thứ 2 nếu Mỹ thực hiện 7 yêu cầu ngày đầu; đang chờ Mỹ trả lời, không có hạn chót. Trump hôm 01/12 nói Mỹ không còn tìm thỏa thuận → rủi ro tin bất ngờ hai chiều.
-– Mỹ bắn vô hiệu tàu dầu M/T Fogas ở vịnh Oman; Iran nói bắn rơi/bắt drone Mỹ gần Qeshm, thêm tàu dầu trúng mìn; tàu bị đánh gần Fujairah/Khor Fakkan (UAE).
+– Araghchi: Iran mở lại Hormuz ngày thứ 2 nếu Mỹ làm 7 yêu cầu ngày đầu; đang chờ Mỹ trả lời, không hạn chót.
+– Mỹ bắn vô hiệu tàu dầu Fogas ở vịnh Oman; Iran nói hạ drone Mỹ gần Qeshm, thêm tàu dầu trúng mìn; tàu bị đánh gần Fujairah (UAE).
 
-Lý do chấm điểm:
-Vẫn LOẠN: tuần trước có ngày 166$, sáng nay thêm nhịp rơi ~70$ phiên Á không tin. Giá chỉ cách đáy sáng 15$, dưới là khoảng trống tới 3.700. Chưa 5/5 vì lịch tin Mỹ 24h tới trống.
-Chạy lại khi: có 1 ngày biên độ <1,5% và giá đi ngang trên 3.700; dù vậy vẫn tắt quanh Fed 02:00 10/12 và CPI 20:30 10/12.
+Lý do:
+Vẫn LOẠN: tuần trước có ngày 166$, sáng nay thêm nhịp ~70$ phiên Á không tin. Giá chỉ cách đáy 15$, bên dưới trống tới 3.700. Chưa 5/5 vì lịch tin Mỹ 24h tới trống.
+Chạy lại khi: 1 ngày biên độ <1,5% và giá đi ngang trên 3.700; vẫn tắt quanh Fed 02:00 10/12 và CPI 20:30 10/12.
 
 Nguồn:
 https://www.ibtimes.com.au/gold-prices-fall-ahead-fed-rate-hike-1879958
 https://www.tmgm.com/en/analysis/market-news/article/forex-today-us-dollar-holds-steady-to-start-critical-fed-week-202612070732
-https://www.fxbrokertrust.com/insights/gold-nears-3750-as-fed-hawks-weigh-safehaven-flows-return
 https://www.tribuneindia.com/news/abbas-araghchi/iran-fm-araghchi-says-tehran-ready-to-reopen-strait-of-hormuz-if-us-implements-demands
 https://www.ndfxbonus.com/2026/12/fed-rate-decision-rba-boc-us-cpi-weekly.html
 
