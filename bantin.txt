@@ -1,43 +1,43 @@
-BẢN TIN VÀNG sáng 09/12 (24h tới, đến 06:45 10/12) – RỦI RO 4/5 – NÊN TẮT BOT CẢ 24H TỚI (đến 06:45 10/12)
+BẢN TIN VÀNG tối 09/12 (24h tới, đến 18:45 10/12) – RỦI RO 4/5 – NÊN TẮT BOT CẢ 24H TỚI (đến 18:45 10/12)
 
-Biên độ hôm qua (08/12): ~1,3% (~50$, 3.747–3.795) → 24h tới nguy hiểm ~7% – THỊ TRƯỜNG LOẠN: (2) 2 ngày ≥2,5% trong 5 phiên (03/12, 04/12).
+Biên độ hôm qua (08/12): ~1,3% (~48$, 3.747–3.795) → 24h tới nguy hiểm ~7% – THỊ TRƯỜNG LOẠN: (2) 2 ngày ≥2,5% trong 5 phiên (03/12, 04/12).
 
 Giá & xu hướng:
-Ngày 08/12 vàng dao động 3.747–3.795, đóng cửa ~3.754 (−0,7%); sáng 09/12 phiên Á quanh 3.750, sát đáy hôm qua. H4 đi ngang lệch xuống dưới 3.795, D1 dưới MA100, xu hướng giảm. DXY ~104,7, lợi suất 10 năm ~5,02%, 30 năm chưa có dữ liệu. Thị trường định giá ~95% Fed TĂNG 25bp lên 4,00–4,25%. Thượng Hải: chưa có dữ liệu.
+Phiên Á 09/12 vàng chạm ~3.750 rồi hồi lên ~3.780 (Reuters 11:08 VN: 3.779,5); chiều tối 09/12 quanh 3.775–3.785, ngày 09/12 chạy ~3.750–3.790 (~40$), chưa có nhịp một chiều 60$. H4 đi ngang 3.745–3.825 chờ Fed; D1 vẫn dưới EMA50 (~3.940), xu hướng giảm (−6% trong 1 tháng). DXY ~104,7 (gần đỉnh 21 tháng), lợi suất 10 năm ~5,00%, 30 năm chưa có dữ liệu. Brent ~90,6$. Thị trường định giá ~94% Fed TĂNG 25bp lên 4,00–4,25%, ~6% tăng 50bp. Trung Quốc: PBOC mua vàng tháng thứ 25 liên tiếp; giá Thượng Hải chưa có dữ liệu.
 
-CẢN & HỖ TRỢ (từ ~3.750)
-Kháng cự 2: 3.811–3.823 (+60 đến +73$, đỉnh 07/12) – phá lên → 3.850, rổ SELL ~100$, cháy
-Kháng cự 1: 3.780–3.795 (+30 đến +45$, đỉnh 08/12) – phá → 3.820 (~70$ từ giá hiện tại), rổ SELL quá ngưỡng 58$
-Giá hiện tại: ~3.750
-Hỗ trợ 1: 3.745–3.747 (−5$, đáy 08/12, đang test) – thủng → 3.706–3.715 (~40$), rổ BUY xuống tầng 8–9
-Hỗ trợ 2: 3.679–3.694 (−55 đến −70$) – thủng → 3.630 (đáy 04/12, ~120$ một mạch), rổ BUY cháy
-Hỗ trợ 3: 3.565–3.582 (−170 đến −185$, đáy 01–02/12)
-Kịch bản nguy hiểm nhất: thủng 3.745 trong phiên Á/Âu 09/12 rồi trượt về 3.700, sau đó Fed tăng lãi + dot plot diều hâu lúc 02:00 10/12 đẩy tiếp xuống 3.680 trở xuống ngay sau khi bot mở khóa. Ngược lại, tin Mỹ–Iran bất ngờ có thể giật lên 3.795–3.820 một mạch.
+CẢN & HỖ TRỢ (từ ~3.778)
+Kháng cự 3: 3.848–3.850 (+70$, đỉnh 07/12 trên HĐ tương lai) – phá → 3.900, rổ SELL cháy
+Kháng cự 2: 3.822 (+44$, đỉnh 07/12, cao nhất từ 18/11) – phá → 3.850 (~70$ từ giá hiện tại), rổ SELL quá ngưỡng 58$
+Kháng cự 1: 3.795–3.809 (+17 đến +31$, đỉnh 08/12 và 09/12)
+Giá hiện tại: ~3.778
+Hỗ trợ 1: 3.745–3.750 (−28 đến −33$, đáy 08–09/12) – thủng → 3.700–3.728 (~50–78$ một mạch), rổ BUY xuống tầng 9–10
+Hỗ trợ 2: 3.684–3.700 (−78 đến −94$) – thủng → 3.630 (đáy 04/12, ~150$ từ giá hiện tại), rổ BUY cháy
+Hỗ trợ 3: 3.565–3.582 (−195$, đáy 01–02/12)
+Kịch bản nguy hiểm nhất: Fed tăng lãi + dot plot báo 2 lần tăng nữa năm 2027 + Warsh diều hâu lúc 02:00–03:30 10/12 → thủng 3.745 sau khi bot mở khóa, trượt một mạch về 3.700 rồi 3.684. Ngược lại, nếu Fed bớt diều hâu, nhịp "mua sau tin" (đã định giá sẵn) có thể giật lên 3.822–3.850.
 
 LỊCH 24H TỚI
-08:00 09/12 – RBNZ lãi suất – ⚠️ bot không né
-08:30 09/12 – CPI/PPI Trung Quốc T11 – ⚠️ bot không né
-Trong ngày – Lagarde, Lane (ECB) phát biểu – ⚠️ bot không né
 21:45 09/12 – BoC lãi suất + Macklem – ⚠️ bot không né
+22:30 09/12 – tồn kho dầu EIA – ⚠️ bot không né
 00:30 10/12 – bot ngừng mở rổ (90 phút trước Fed)
-02:00 10/12 – Fed quyết định lãi suất + dot plot 2027; 02:30 họp báo Chủ tịch Warsh – bot tự né (biến động có thể kéo dài sau khi mở khóa)
-Xa hơn: 20:30 10/12 CPI Mỹ T11 + đơn thất nghiệp – bot tự né; 10/12 SNB; hạn chót ngân sách Mỹ 11/12 (giờ Mỹ, ~12:00 12/12 VN), nguy cơ đóng cửa chính phủ – ⚠️ không né; ~04:57 12/12 bot tự khóa trước cuối tuần.
+02:00 10/12 – Fed quyết định lãi suất + dot plot; 02:30 họp báo Chủ tịch Warsh – bot tự né (nhịp kéo dài sau khi mở khóa thì không né)
+~04:00 10/12 – KQKD Broadcom, Adobe (ảnh hưởng chứng khoán) – ⚠️ bot không né
+15:30 10/12 – SNB lãi suất – ⚠️ bot không né
+Xa hơn: 20:30 10/12 CPI Mỹ T11 + đơn thất nghiệp – bot tự né (ngừng mở rổ từ 19:00 10/12); hạn chót ngân sách Mỹ 11/12 (giờ Mỹ), nguy cơ đóng cửa chính phủ – ⚠️ không né; ~04:57 12/12 bot tự khóa trước cuối tuần.
 
 Địa chính trị (24h qua):
-– 08/12 Bộ Tài chính Mỹ trừng phạt thêm hàng chục cá nhân, công ty, tàu chở dầu Iran; Bessent cảnh báo "đáp trả tàn khốc" nếu Iran tấn công lực lượng Mỹ.
-– IRGC nói thêm 3 tàu dầu nổ vì trúng mìn ở Hormuz (eo vẫn đóng, ngày 282).
-– Lãnh tụ Iran chưa duyệt đàm phán hạt nhân; Quốc hội Mỹ đang mặc cả giới hạn tác chiến Iran trong gói ngân sách.
+– Mỹ công bố đợt trừng phạt mới với hàng chục cá nhân, công ty, tàu dầu Iran ("Operation Economic Outcast"), nói kinh tế Iran đang ở "giai đoạn sụp đổ tăng tốc".
+– Al Jazeera 09/12: Houthi bắn tên lửa đạn đạo vào Riyadh, một tòa tháp trúng đòn; Iran cho nghỉ toàn quốc 09/12 để tiết kiệm nhiên liệu.
+– Hormuz vẫn đóng; Ngoại trưởng Iran nói Iraq có "vai trò quan trọng" giảm căng thẳng, chưa có lịch đàm phán.
 
 Lý do:
-Vẫn LOẠN theo (2). Giá đang nằm ngay hỗ trợ 3.745, bên dưới trống tới ~3.700; 24h tới có Fed tăng lãi suất (bot né được lúc ra tin nhưng không né được nhịp kéo dài sau đó) cùng căng thẳng Iran leo thang sau trừng phạt mới.
+Vẫn LOẠN theo (2). Đêm nay có Fed tăng lãi suất kèm dot plot 2027: bot né được lúc ra tin nhưng nhịp 50–80$ kéo dài sau khi mở khóa là rủi ro chính, trong khi giá chỉ cách hỗ trợ 3.745 khoảng 30$, bên dưới trống tới 3.700. Trung Đông leo thang thêm (trừng phạt, Houthi đánh Riyadh).
 Chạy lại khi: điều kiện (2) hết (sớm nhất sau phiên 10/12), có 1 ngày biên độ <1,5% và giá đi ngang trên 3.745; vẫn tắt quanh CPI 20:30 10/12.
 
 Nguồn:
+https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47K03Q:0-gold-ticks-up-with-fed-rate-decision-on-tap/
+https://ancstockinvestments.com/blog/2026/12/09/fed-decision-today-gold-warsh-dot-plot/
+https://www.economies.com/investing/commodities/gold/gold-oil-and-bitcoin-today-9-december-2026-fed-decision-at-19-00-gmt-209
 https://tradingeconomics.com/commodity/gold
-https://www.fxstreet.com/news/gold-loses-momentum-to-near-3-750-ahead-of-fed-rate-decision-202612082319
-https://www.fxbrokertrust.com/insights/gold-holds-near-3772-as-markets-await-fed-decision-and-dot-plot
-https://www.indexbox.io/blog/gold-falls-below-3800-as-investors-position-ahead-of-fed-decision/
-https://www.outlookindia.com/international/us-fresh-iran-sanctions-oil-tankers-strait-of-hormuz
-https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-7th-11th-december-2026
+https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh
 
 Chỉ đánh giá rủi ro cho bot lưới, không phải khuyến nghị mua/bán.
