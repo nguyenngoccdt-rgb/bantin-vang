@@ -1,38 +1,39 @@
-BẢN TIN VÀNG sáng 10/12 (24h tới, đến 06:45 11/12) – RỦI RO 5/5 – NÊN TẮT BOT CẢ 24H TỚI (đến 06:45 11/12)
+BẢN TIN VÀNG tối 10/12 (24h tới, đến 18:45 11/12) – RỦI RO 5/5 – NÊN TẮT BOT CẢ 24H TỚI (đến 18:45 11/12)
 
-Biên độ hôm qua (09/12): ~2,6% (~99$, 3.717–3.817) → 24h tới nguy hiểm ~26% – THỊ TRƯỜNG LOẠN: (2) 3 ngày ≥2,5% trong 5 phiên (03/12, 04/12, 09/12); (4) nhịp rơi 68$ một mạch trong 20 phút sau Fed.
+Biên độ hôm qua (nến 09/12 tính đến sáng 10/12): ~3,6% (~136$, 3.718–3.854) → 24h tới nguy hiểm ~26% – THỊ TRƯỜNG LOẠN: (1) biên độ ≥3%; (2) 3 ngày ≥2,5% trong 5 phiên; (4) nhịp tăng 136$ một mạch 02:20→04:05 10/12.
 
-Giá & xu hướng:
-02:00 10/12 Fed tăng 25bp lên 4,00–4,25%, dot plot báo thêm ≥2 lần tăng 2027. Vàng rơi 3.786 → 3.718 lúc 02:20 (−68$), Warsh nói trung tính thì bật lên 3.807 lúc 03:05 (+89$/45 phút) và ~3.825 đầu phiên Á 10/12. H4 hồi lên, D1 vẫn giảm (dưới MA100 ~4.130). DXY ~105,1; lợi suất 10 năm ~4,95%, 30 năm chưa có dữ liệu; Brent ~90$; Trung Quốc chưa có dữ liệu mới.
+Giá & xu hướng 24h qua:
+Sau Fed: 3.718 lúc 02:20 10/12 → vọt 3.854 lúc 04:05 10/12 (+136$, đỉnh 3 tuần) → trượt cả phiên Á–Âu về 3.756 lúc 15:15 10/12 (−98$). Hiện ~3.770–3.785. H4 giảm, D1 giảm (tháng qua −5%). DXY ~104,8; lợi suất 10 năm thấp nhất hơn 1 tuần (chưa có số); 30 năm, dầu, Trung Quốc chưa có dữ liệu.
 
-CẢN & HỖ TRỢ (từ ~3.825)
-Kháng cự 2: 3.850–3.890 (+25 đến +65$, vùng cung H4) – phá lên → 3.930 (+105$), rổ SELL cháy
-Kháng cự 1: 3.835 (+10$, MA200 H4) – phá → 3.850–3.870 (~45$), rổ SELL tầng 9–10
-Giá hiện tại: ~3.825
-Hỗ trợ 1: 3.800–3.807 (−18 đến −25$, số tròn, đỉnh 03:05) – thủng → 3.785 (~40$), rổ BUY tầng 9
-Hỗ trợ 2: 3.745–3.750 (−75$, đáy 08–09/12) – thủng tới đây là rổ BUY đã quá 58$, cháy
-Hỗ trợ 3: 3.700–3.718 (−110$, đáy sau Fed) – thủng → 3.630 (đáy 04/12)
-Kịch bản nguy hiểm nhất: nhịp hồi 100$ sau Fed đảo chiều trong phiên Á/Âu 10/12 → rơi một mạch về 3.785–3.750, không có tin hẹn giờ để bot né. Ngược lại phá 3.850 → 3.890–3.930, rổ SELL cháy.
+CẢN & HỖ TRỢ (từ ~3.775)
+Kháng cự 2: 3.854–3.862 (+80$, đỉnh 3 tuần) – phá lên → 3.890–3.917 (~40–60$ nữa), rổ SELL cháy
+Kháng cự 1: 3.800–3.827 (+25 đến +52$, số tròn + R1) – phá → 3.854 (~80$ từ giá hiện tại), rổ SELL quá 58$, cháy
+Giá hiện tại: ~3.775
+Hỗ trợ 1: 3.747–3.756 (−20 đến −28$, đáy 15:15 10/12, đường xu hướng tăng) – thủng → 3.718 (~57$ một mạch), rổ BUY tầng 9–10
+Hỗ trợ 2: 3.718 (−57$, đáy sau Fed) – thủng → 3.680–3.700 (~95$), rổ BUY cháy
+Hỗ trợ 3: 3.680–3.690 (−90$) – thủng → 3.630 rồi 3.565–3.580
+Kịch bản nguy hiểm nhất: CPI 20:30 10/12 lõi ≥0,3% → rơi qua 3.747 về 3.718–3.700 (60–75$), kéo dài sau khi bot mở khóa. Lõi ≤0,1% → bật lên 3.827–3.854, rổ SELL nguy hiểm.
 
 LỊCH 24H TỚI
-15:30 10/12 – SNB lãi suất + Schlegel – ⚠️ bot không né
-~18:00 10/12 – NHTW Thổ Nhĩ Kỳ lãi suất – ⚠️ bot không né
 19:00 10/12 – bot ngừng mở rổ (90 phút trước CPI)
 20:30 10/12 – CPI Mỹ T11 (dự báo 3,7% năm, lõi 2,9%) + đơn thất nghiệp – bot tự né (nhịp kéo dài sau khi mở khóa thì không né)
-Xa hơn: tối 11/12 Fed Goolsbee, Cook, Waller phát biểu – ⚠️ không né; hạn chót ngân sách Mỹ hết 11/12 (giờ Mỹ), chưa có thỏa thuận, nguy cơ đóng cửa chính phủ – ⚠️ không né; ~04:57 12/12 bot tự khóa trước cuối tuần.
+14:00 11/12 – GDP Anh T10 – ⚠️ bot không né (ảnh hưởng nhỏ)
+Cả ngày 11/12 – Quốc hội Mỹ chạy đua hạn chót ngân sách, tin có thể ra bất cứ lúc nào – ⚠️ bot không né
+Xa hơn: Fed Goolsbee, Cook, Waller phát biểu 11/12 giờ Mỹ (đêm 11/12–sáng 12/12 VN) – ⚠️ không né; hạn chót ngân sách 11:59 12/12 VN, đổ vỡ → chính phủ Mỹ đóng cửa, rủi ro gap đầu phiên 14/12; ~04:57 12/12 bot tự khóa cuối tuần.
 
 Địa chính trị (24h qua):
-– Hormuz: Iran nói 1 tàu dầu cháy do trúng thủy lôi phía đông eo biển; đàm phán vẫn bế tắc, Lãnh tụ tối cao Iran chưa duyệt đàm phán hạt nhân.
-– Houthi đe dọa Kingdom Tower ở Riyadh, tiếp tục đánh miền nam Ả Rập Xê Út.
+– Hormuz vẫn đóng (ngày 283), thêm tàu dầu ngại nhận hàng sau loạt vụ trúng thủy lôi.
+– Iran chưa duyệt đàm phán hạt nhân; Tehran hạn chế bay 13/12.
+– Mỹ: tranh cãi ngân sách chiến sự Iran làm tắc thỏa thuận ngân sách.
 
 Lý do:
-LOẠN theo (2) và (4): vài giờ qua vàng chạy 68$ xuống rồi ~100$ lên – đúng loại nhịp làm cháy bot; biên độ 2,6% → ~26% ngày nguy hiểm; còn CPI 20:30 10/12 và rủi ro đóng cửa chính phủ Mỹ.
-Chạy lại khi: có 1 ngày biên độ <1,5%, giá đi ngang 3.785–3.850, qua CPI không có nhịp 60$; điều kiện (2) sớm nhất hết từ 16/12.
+LOẠN theo (1), (2), (4): 24h qua vàng chạy +136$ rồi −98$, đúng loại nhịp làm cháy bot; biên độ 3,6% → ~26% ngày nguy hiểm; còn CPI 20:30 10/12 và rủi ro chính phủ Mỹ đóng cửa.
+Chạy lại khi: có 1 ngày biên độ <1,5%, giá đi ngang trên 3.747, qua CPI không có nhịp 60$; điều kiện (2) sớm nhất hết từ 16/12.
 
 Nguồn:
-https://roboforex.com/blog/analysis/gold-price-after-fed-rate-hike
-https://www.fxstreet.com/news/gold-rebounds-above-3-800-despite-fed-rate-hike-us-cpi-inflation-data-in-focus-202612092322
-https://www.kitco.com/news/off-the-wire/2026-12-09/fed-unanimously-raises-rates-treasury-yields-pull-back
-https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-7th-11th-december-2026
+https://www.fxbrokertrust.com/insights/gold-holds-above-3752-pivot-as-markets-eye-us-cpi-and-rate-path
+https://www.fxstreet.com/news/gold-slides-as-fed-signals-more-rate-hikes-in-2027-us-cpi-looms-202612101104
+https://www.bloomberg.com/news/articles/2026-12-10/more-oil-tankers-appear-reluctant-to-pick-up-cargoes-near-hormuz
+https://www.shutdowntracker.com/government-shutdown-update
 
 Chỉ đánh giá rủi ro cho bot lưới, không phải khuyến nghị mua/bán.
