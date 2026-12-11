@@ -1,35 +1,38 @@
-BẢN TIN VÀNG sáng 11/12 (24h tới, đến 06:45 12/12) – RỦI RO 5/5 – NÊN TẮT BOT CẢ 24H TỚI (đến 06:45 12/12)
-Biên độ hôm qua (10/12): ~4,3% (~165$, 3.670–3.835) → 24h tới nguy hiểm ~26% – THỊ TRƯỜNG LOẠN: (1) biên độ ≥3%; (2) 09/12 và 10/12 đều ≥2,5%; (4) rơi ~135$ một mạch sau CPI.
+BẢN TIN VÀNG tối 11/12 (24h tới, đến 18:45 12/12) – RỦI RO 5/5 – NÊN TẮT BOT CẢ 24H TỚI (đến 18:45 12/12)
+Biên độ hôm qua (10/12): ~4,3% (~165$, 3.670–3.835) → 24h tới nguy hiểm ~26% – THỊ TRƯỜNG LOẠN: (1) biên độ ≥3%; (2) 09/12 và 10/12 đều ≥2,5%; (4) 11/12 bật ~95$ một mạch từ 3.635 lên ~3.730.
 
 Giá & xu hướng 24h qua:
-~3.805 lúc 20:30 10/12 → CPI thấp hơn dự báo nhưng USD, lợi suất vẫn tăng → rơi 3.719 (01:52 11/12), thủng 3.700 (02:41 11/12), đáy ~3.670, gần như không hồi. Hiện ~3.685. H4, D1 giảm. DXY ~105 (gần đỉnh 21 tháng); lợi suất 10 năm ~4,95%; 30 năm, Trung Quốc chưa có dữ liệu; Brent ~90$.
+Phiên châu Á 11/12 rơi tiếp thủng 3.650, đáy ~3.635 (đáy 04/12). Sau đó chứng khoán toàn cầu bán tháo (lo ngại vốn cho AI, Hàn Quốc/Đài Loan −5%), lợi suất Mỹ giảm → vàng bật thẳng lên ~3.730 (khoảng 18:00 11/12). Biên độ riêng 11/12 đã ~2,6%. D1 vẫn giảm (nến nhấn chìm giảm 10/12, gãy trendline), H4 hồi kỹ thuật. DXY gần đỉnh 21 tháng; lợi suất 10 năm ~4,92%, 30 năm ~5,29%; WTI ~81$, Brent ~88$. Trung Quốc: chưa có dữ liệu.
 
 CẢN & HỖ TRỢ
-Kháng cự 2: 3.776–3.805 (+90 đến +120$) – tới đây đã quá 58$, rổ SELL cháy
-Kháng cự 1: 3.700–3.704 (+15–20$, số tròn) – phá lên → 3.750–3.776 (~65–90$ từ giá hiện tại), rổ SELL tầng 10 hoặc cháy
-Giá hiện tại: ~3.685
-Hỗ trợ 1: 3.630–3.650 (−35 đến −55$) – thủng → 3.600 rồi 3.570 (~85–115$ một mạch), rổ BUY cháy
-Hỗ trợ 2: 3.570–3.600 (−85 đến −115$, đáy 02/12) – thủng → 3.512 (đáy năm 20/11)
-Kịch bản nguy hiểm nhất: phiên Âu–Mỹ 11/12 bán tiếp, thủng 3.650 → 3.600–3.570, rổ BUY cháy. Ngược lại: Thượng viện thông qua ngân sách hoặc Waller/Cook mềm mỏng → hồi mạnh qua 3.704 lên 3.750+, rổ SELL nguy hiểm.
+Kháng cự 2: 3.790 (+60$, trendline gãy) – phá lên → 3.835–3.850 (đỉnh 09–10/12, ~+105–120$), rổ SELL cháy
+Kháng cự 1: 3.745–3.750 (+15–20$, đáy 07–08/12, Fibo 23,6%) – phá lên → 3.790 (~60$ từ giá hiện tại), rổ SELL tầng 10/sát cháy
+Giá hiện tại: ~3.730
+Hỗ trợ 1: 3.700 (−30$, số tròn) – thủng → 3.635 (~95$ một mạch từ giá hiện tại), rổ BUY cháy
+Hỗ trợ 2: 3.635 (−95$, đáy 04/12 và 11/12) – thủng → 3.586 rồi 3.550, xa hơn 3.512 (đáy năm 20/11)
+Kịch bản nguy hiểm nhất: đêm 11/12 Fed phát biểu cứng rắn + USD tăng → mất 3.700, rơi lại 3.635 (rổ BUY cháy). Ngược lại chứng khoán Mỹ bán tháo tiếp, lợi suất giảm → phá 3.750 lên 3.790 (rổ SELL cháy). Cả hai hướng đều 60$+.
 
 LỊCH 24H TỚI
-Cả ngày 11/12 – Thượng viện Mỹ bỏ phiếu thủ tục dự luật ngân sách tạm thời (giờ chưa rõ) – ⚠️ bot không né
-11/12 giờ Mỹ – Fed Goolsbee, Barkin phát biểu (giờ chưa rõ) – ⚠️ bot không né
+Đêm 11/12 – Thượng viện Mỹ bỏ phiếu cuối dự luật ngân sách tạm thời (giờ chưa rõ, dự kiến thông qua) – ⚠️ bot không né
 02:00 12/12 – Fed Waller phát biểu – ⚠️ bot không né
 02:15 12/12 – Fed Cook phát biểu – ⚠️ bot không né
 04:57 12/12 – khóa trước đóng phiên cuối tuần – bot tự né
-Xa hơn: hạn chót ngân sách 11:59 12/12, đổ vỡ → chính phủ Mỹ đóng cửa, rủi ro gap đầu phiên sáng 14/12.
+11:59 12/12 – hạn chót ngân sách Mỹ (thị trường đã đóng cửa)
+Xa hơn: nếu ngân sách đổ vỡ → chính phủ Mỹ đóng cửa, rủi ro gap đầu phiên sáng 14/12; Israel phải bỏ phiếu chính phủ mới trước 14/12; BoE 17/12, BoJ 18/12.
 
 Địa chính trị (24h qua):
-– Hormuz vẫn đóng (ngày 284), tàu dầu ngại nhận hàng; tấn công lan ra Vịnh Oman.
+– Houthi tiếp tục tấn công Ả Rập Xê Út (trúng tháp Kingdom ở Riyadh), tàu bị tấn công gần Hormuz; Mỹ thêm trừng phạt mạng lưới vận chuyển dầu Iran.
+– Hạ viện Mỹ thông qua nghị quyết hạn chế chiến dịch quân sự với Iran; ông Netanyahu mất ghế, dầu giảm ~2%.
 
 Lý do:
-LOẠN theo (1), (2), (4): 2 ngày liền biên độ 3,6% và ~4,3%, vừa có nhịp rơi 135$ không hồi; giá chỉ cách hỗ trợ 3.650 ~35$. Fed tăng lãi suất, báo tăng tiếp 2027, USD mạnh → cú 60$+ có thể đến bất kỳ giờ nào.
-Chạy lại khi: có 1 ngày biên độ <1,5%, giá đi ngang trên 3.630–3.650, qua tin ngân sách và mở cửa 14/12 không có nhịp 60$; điều kiện (2) sớm nhất hết từ 17/12.
+LOẠN theo (1), (2), (4): 3 ngày liền biên độ 3,6% – 4,3% – ~2,6%+, vừa có nhịp bật 95$ không hồi chỉ trong vài giờ. Fed vừa tăng lãi suất, thị trường đặt >75% khả năng tăng tiếp tháng 1/2027, chứng khoán hoảng loạn → cú 60$+ có thể đến bất kỳ giờ nào đến lúc đóng phiên 04:57 12/12.
+Chạy lại khi: có 1 ngày biên độ <1,5%, giá đi ngang trên 3.635–3.700, qua tin ngân sách và mở cửa 14/12 không có nhịp 60$; điều kiện (2) sớm nhất hết từ 17/12.
 
 Nguồn:
-https://www.fxstreet.com/news/gold-tumbles-below-3-700-as-fed-raises-rates-and-signals-more-increases-next-year-202612102320
-https://www.fxempire.com/forecasts/article/november-cpi-falls-0-1-as-core-inflation-cools-gold-drops-and-dollar-rises-1651252
-https://www.rollcall.com/2026/12/10/shutdown-risk-ebbs-as-senate-turns-to-house-passed-funding-bill
+https://www.fxstreet.com/news/gold-price-forecast-xau-usd-finds-support-at-3-635-area-to-return-above-3-700-202612110952
+https://fxstreet.com/news/gold-weakens-below-3-650-as-usd-sits-near-21-month-top-on-fed-hike-bets-and-iran-risks-202612110441
+https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--11-december-2026-11122026
+https://federalnewsnetwork.com/congress/2026/12/senate-poised-to-pass-bill-to-avoid-shutdown-before-midnight-friday-deadline/
+https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm
 
 Chỉ đánh giá rủi ro cho bot lưới, không phải khuyến nghị mua/bán.
