@@ -1,26 +1,24 @@
-BẢN TIN VÀNG sáng 13/12 (24h tới, đến 06:45 14/12) – RỦI RO 4/5 – NÊN TẮT BOT CẢ 24H TỚI (đến 06:45 14/12; thị trường mở cửa lại khoảng 06:00 14/12)
+BẢN TIN VÀNG sáng 13/12 (24h tới, đến 06:45 14/12) – RỦI RO 4/5 – NÊN TẮT BOT CẢ 24H TỚI
 Biên độ phiên gần nhất (11/12): ~2,7% (~100$, 3.641–3.741) → phiên kế tiếp nguy hiểm ~26% – THỊ TRƯỜNG LOẠN: (2) 10/12 (~4,3%) và 11/12 (~2,7%) đều ≥2,5% trong 5 phiên gần nhất.
 
 Giá & xu hướng:
-Vàng đóng tuần ngày 12/12 (04:57 giờ VN) ngay trên 3.700, quanh 3.715–3.730 (chưa có số chốt chính xác). Cả tuần giảm ~1,7% sau khi Fed tăng lãi 25 điểm ngày 09/12 (lên 4,00–4,25%). Đỉnh tuần ~3.854 trước tin Fed. D1 nghiêng giảm, H4 hồi kỹ thuật từ 3.641. Thị trường đóng cửa cuối tuần nên giá không đổi. Brent rơi dưới 85$ (thấp nhất từ tháng 8). Lợi suất 10 năm ~4,9%. Lợi suất 30 năm, DXY, Trung Quốc: chưa có dữ liệu mới.
+Vàng đóng tuần 12/12 ngay trên 3.700 (~3.715–3.730, chưa có số chốt chính xác), cả tuần −1,7% sau khi Fed tăng lãi 25 điểm 09/12 (4,00–4,25%). Đỉnh tuần ~3.854. D1 nghiêng giảm, H4 hồi từ 3.641. Cuối tuần đóng cửa, giá không đổi. Brent dưới 85$; lợi suất 10 năm ~4,9%; lợi suất 30 năm, DXY, Trung Quốc: chưa có dữ liệu mới.
 
 CẢN & HỖ TRỢ
-Kháng cự 3: 3.870 (+~150$, vùng 3.870–3.872 giới phân tích nhắc) – phá lên → 4.000
 Kháng cự 2: 3.798–3.854 (+~80–130$, đỉnh tuần) – chạm tới đây đã quá sức chịu 58$, rổ SELL cháy
 Kháng cự 1: 3.741 (+~20$, đỉnh 11/12) – phá lên → 3.798 (~55–60$ một mạch), rổ SELL sát tầng 10
 Giá hiện tại: ~3.720 (giá đóng tuần)
 Hỗ trợ 1: 3.700 (−~20$, số tròn) – thủng → 3.641 (~60$ một mạch), rổ BUY sát tầng 10
 Hỗ trợ 2: 3.641 (−~80$, đáy 11/12, thoái lui 50%) – thủng → 3.600 rồi 3.500 (thêm 40–140$), rổ BUY cháy
-Hỗ trợ 3: 3.426 (−~295$, đáy cuối tháng 11)
-Kịch bản nguy hiểm nhất cho bot: giá mở cửa khoảng 06:00 14/12 nhảy khoảng (gap) do tin Trung Đông cuối tuần, rồi chạy một mạch trong phiên châu Á sáng 14/12 (không có tin hẹn giờ, bot không né). Hướng xuống thủng 3.700 về 3.641 (~80$) nguy hiểm nhất.
+Kịch bản nguy hiểm nhất cho bot: giá mở cửa khoảng 06:00 14/12 nhảy khoảng (gap) do tin Trung Đông cuối tuần, rồi chạy một mạch trong phiên châu Á sáng 14/12 (bot không né). Hướng xuống thủng 3.700 về 3.641 (~80$) nguy hiểm nhất.
 
 LỊCH 24H TỚI
-06:46 13/12 → ~06:00 14/12 – thị trường vàng ĐÓNG CỬA, không có sự kiện kinh tế; bot đã tự khóa rổ trước giờ đóng phiên.
+06:46 13/12 → ~06:00 14/12 – thị trường ĐÓNG CỬA, bot đã tự khóa rổ.
 ~06:00 14/12 – mở cửa tuần mới – ⚠️ bot không né (rủi ro gap, chênh lệch giá giãn rộng).
 Xa hơn: 15/12 PPI Mỹ (bot tự né); 16/12 Retail Sales Mỹ (bot tự né), PMI sơ bộ (⚠️ bot không né); 17/12 ECB, BoE (⚠️ bot không né); 18/12 BoJ (⚠️ bot không né).
 
 ĐIỂM NÓNG ĐỊA CHÍNH TRỊ
-Houthi leo thang với Ả Rập Xê Út: tấn công sân bay, hạ tầng, ra lệnh sơ tán khu tài chính Riyadh và cảng Jeddah; Mỹ khuyến cáo công dân trong khu vực cảnh giác (12/12). IRGC nói 2 tàu dầu trúng mìn ở Hormuz. CENTCOM đã buộc 170 tàu đổi hướng, lưu lượng Hormuz vẫn thấp hơn ~80%. CIA nói nguồn thu dầu của Iran cạn vào cuối tháng 12, giới phân tích lo nguy cơ leo thang. Israel đổi thủ tướng (Eisenkot thay Netanyahu, 11/12). Đàm phán Mỹ–Iran bế tắc, chưa có hạn chót mới. Chưa thấy tin lớn mới trong đêm 12–13/12.
+Houthi leo thang với Ả Rập Xê Út: đánh sân bay, hạ tầng, đòi sơ tán khu tài chính Riyadh và cảng Jeddah; Mỹ khuyến cáo công dân cảnh giác (12/12). IRGC nói 2 tàu dầu trúng mìn ở Hormuz; lưu lượng vẫn thấp hơn ~80%. CIA: nguồn thu dầu Iran cạn cuối tháng 12, nguy cơ leo thang. Israel đổi thủ tướng (Eisenkot, 11/12). Đàm phán Mỹ–Iran bế tắc. Chưa thấy tin lớn mới đêm 12–13/12.
 
 LÝ DO CHẤM ĐIỂM
 Thị trường loạn (2 ngày biên độ ≥2,5% trong 5 phiên), Fed đang tăng lãi, Trung Đông nóng lên cuối tuần. 24h tới gần như không có giao dịch, rủi ro dồn vào giờ mở cửa sáng 14/12.
@@ -31,6 +29,5 @@ https://www.fxbrokertrust.com/insights/gold-slips-172-weekly-holds-3700-after-ha
 https://roboforex.com/beginners/analytics/forex-forecast/gold/xau-usd-gold-weekly-forecast-2026-12-11/
 https://gulfnews.com/world/mena/middle-east-conflict-saudi-air-defences-down-houthi-drones-targeting-riyadh-rubio-pledges-unwavering-us-support-as-eisenkots-new-israeli-government-takes-shape-1.500779570
 https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html
-https://gulfnews.com/world/mena/strait-of-hormuz-crisis-us-redirects-170-ships-as-blockade-of-iran-continues-1.500780736
 
 Chỉ đánh giá rủi ro cho bot lưới, không phải khuyến nghị mua/bán.
