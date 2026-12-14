@@ -1,37 +1,37 @@
-BẢN TIN VÀNG sáng 14/12 (24h tới, đến 06:45 15/12) – RỦI RO 4/5 – NÊN TẮT BOT CẢ 24H TỚI (đến 06:45 15/12)
-Biên độ hôm qua (thứ Sáu 11/12): 2,7% (~100$, 3.641–3.741) → 24h tới nguy hiểm ~26% – THỊ TRƯỜNG LOẠN: 2 ngày biên độ ≥2,5% trong 5 phiên (thứ Năm 10/12: 4,4% ~161$; thứ Sáu 11/12: 2,7%)
+BẢN TIN VÀNG tối 14/12 (24h tới, đến 18:45 15/12) – RỦI RO 4/5 – NÊN TẮT BOT CẢ 24H TỚI (đến 18:45 15/12)
+Biên độ hôm qua (thứ Sáu 11/12): 2,7% (~100$, 3.641–3.741) → 24h tới nguy hiểm ~26% – THỊ TRƯỜNG LOẠN: 2 ngày biên độ ≥2,5% trong 5 phiên (10/12: ~4,4%; 11/12: 2,7%) + hôm nay 14/12 đã có nhịp rơi ~60–65$ một mạch
 
 GIÁ & XU HƯỚNG
-Vàng đóng cửa thứ Sáu ~3.730 (+1,3%) sau khi thủng xuống 3.641 trong phiên châu Á rồi hồi ~100$. Chưa có dữ liệu giá mở cửa sáng nay 14/12. Xu hướng D1 và H4 vẫn GIẢM sau khi Fed tăng lãi 09/12 lên 4,00–4,25% và báo còn tăng năm 2027; lợi suất 10 năm Mỹ 4,88%, USD gần đỉnh 21 tháng. Đầu tuần dầu đi ngang gần đáy tháng 8 (Brent ~85$).
+Đầu tuần vàng lên ~3.750 rồi bị bán mạnh, rơi một mạch về ~3.680 trong phiên châu Á–Âu 14/12 (giảm ~57$, −1,5% so với đóng cửa thứ Sáu 3.738). Xu hướng H4 và D1 đều GIẢM. USD (DXY ~105,7) sát đỉnh 21 tháng, lợi suất 10 năm Mỹ ~4,90%, thị trường đặt ~83% khả năng Fed tăng lãi tiếp tháng 1. Lợi suất 30 năm, dầu, giá vàng Thượng Hải: chưa có dữ liệu mới.
 
 CẢN & HỖ TRỢ
-Kháng cự 2: 3.800–3.843 (+70 đến +113$) – vùng đỉnh 09–10/12; phá lên → 3.870–3.890, rổ SELL có thể xuống tầng 9–10
-Kháng cự 1: 3.741 (+11$) – đỉnh thứ Sáu; vượt → 3.800 (~60$ một mạch, ngang sức chịu bot)
-Giá hiện tại: ~3.730 (giá đóng cửa thứ Sáu)
-Hỗ trợ 1: 3.700 (−30$) – số tròn; thủng → 3.641–3.650 (~55$ một mạch), rổ BUY có thể xuống tầng 9–10
-Hỗ trợ 2: 3.641 (−89$) – đáy thứ Sáu; thủng → 3.600 rồi 3.500 (thêm 40–140$), vượt xa sức chịu 58$ → nguy cơ cháy
-Hỗ trợ 3: 3.600 (−130$) – số tròn, nhiều nhà phân tích nhắc; thủng → 3.500, đáy năm 3.426
-Kịch bản nguy hiểm nhất cho bot: phiên châu Á/Âu 14/12 vàng thủng 3.700 theo đà USD mạnh (giống sáng 11/12 và 19/11) và rơi một mạch về 3.641 → rổ BUY cháy. Chiều ngược lại: Mỹ/Israel ra tay với Iran sau vụ mìn ở Hormuz → vàng giật lên 3.800.
+Kháng cự 2: 3.800 (+115$) – vùng gãy xu hướng; phá lên → 3.850 (đỉnh 09/12), rổ SELL quá sức chịu
+Kháng cự 1: 3.740–3.750 (+60$) – đỉnh thứ Sáu, nơi bị bán sáng nay; vượt → 3.800 (~50$ một mạch)
+Cản gần: 3.700 (+15$) – số tròn vừa bị thủng
+Giá hiện tại: ~3.685
+Hỗ trợ 1: 3.635–3.641 (−45 đến −50$) – đáy thứ Sáu và đáy 04/12; rổ BUY mở quanh 3.685 tới đây đã ở tầng 9–10
+Hỗ trợ 2: 3.600 (−85$) – số tròn; thủng 3.635 là rơi tiếp về đây ~35–40$ nữa → VƯỢT sức chịu 58$, nguy cơ cháy
+Hỗ trợ 3: 3.550–3.570 (−115 đến −135$) – đáy 02/12 và cuối tháng 11; xa hơn là đáy năm 3.426 (25/11)
+Kịch bản nguy hiểm nhất cho bot: USD tiếp tục mạnh, vàng thủng 3.635 trong phiên Mỹ 14/12 hoặc phiên châu Á 15/12 (giống 11/12 và 19/11) → rơi một mạch về 3.600 → rổ BUY cháy. Chiều ngược lại: Mỹ/Israel tấn công Iran bất ngờ → vàng giật lên 3.750–3.800.
 
 LỊCH 24H TỚI
-Trong ngày 14/12 – Ủy ban Nhà Trắng điều tra Thống đốc Fed Lisa Cook họp (chưa rõ giờ) – ⚠️ bot không né
-Trong ngày 14/12 – Phản ứng của Mỹ/Israel về vụ mìn ở Hormuz, chưa có giờ – ⚠️ bot không né
-Không có dữ liệu kinh tế Mỹ mạnh hay phát biểu Fed trong 24h tới.
-Xa hơn: 19:00, 21:00 và 22:00 15/12 Phó Chủ tịch Fed Bowman phát biểu/điều trần (⚠️ bot không né); 20:30 15/12 PPI Mỹ (bot tự né); 20:30 16/12 Retail Sales Mỹ (bot tự né); 17/12 ECB và BoE, 18/12 BoJ quyết định lãi suất (có thể tăng lãi, ⚠️ bot không né); 04:57 19/12 đóng phiên cuối tuần (bot tự né).
+20:30 14/12 – Musalem (Fed St. Louis) phát biểu – ⚠️ bot không né
+14–15/12 – Thượng đỉnh G20 ở Doral (Mỹ), Trump gặp Tập Cận Bình bên lề, bàn gia hạn đình chiến thương mại (chưa có giờ) – ⚠️ bot không né
+Bất kỳ giờ nào – Trump nói có thể "kết thúc luôn" với Iran, đang cân nhắc đánh lại cơ sở hạt nhân – ⚠️ bot không né
+Xa hơn: 19:00, 21:00, 22:00 15/12 Bowman (Phó Chủ tịch Fed) và Williams (Fed New York) phát biểu (⚠️ không né); 20:30 15/12 PPI Mỹ (bot tự né); 20:30 16/12 Retail Sales (bot tự né); 17/12 ECB, BoE; 18/12 BoJ (có thể tăng lãi, ⚠️ không né); 04:57 19/12 đóng phiên cuối tuần (bot tự né).
 
 ĐIỂM NÓNG ĐỊA CHÍNH TRỊ
-13/12: Vệ binh Cách mạng Iran nói 5 tàu dầu trúng mìn, bốc cháy ở eo Hormuz vì đi "tuyến không được phép"; Mỹ bác bỏ, nói luồng tàu vẫn thông, chưa cơ quan hàng hải nào xác nhận. Tân Thủ tướng Israel Eisenkot họp an ninh 4 tiếng về Iran; Trump mời ông sang Washington, báo Israel cho rằng một đợt tấn công chung Mỹ–Israel là có thể. Eo Hormuz vẫn đóng, hạn cấm tàu từ 01/01/2027 của Iran còn treo.
+14/12: Trump nói sẽ phủ quyết luật quốc phòng nếu nó hạn chế tấn công Iran, và Mỹ "có thể tấn công để kết thúc tất cả"; Axios: Trump cân nhắc đánh lại cơ sở hạt nhân Iran, sắp gặp Thủ tướng Israel Eisenkot. Iran nói 5 tàu trúng mìn ở Hormuz, Mỹ bác bỏ. Hormuz vẫn căng.
 
 LÝ DO CHẤM ĐIỂM
-Thị trường loạn theo quy tắc: 2 ngày liền biên độ ≥2,5%, mỗi ngày đều có nhịp một mạch trên 60$. Xu hướng giảm, giá chỉ cách hỗ trợ 3.700 có 30$. Thêm rủi ro Hormuz leo thang có thể làm giá giật mạnh bất cứ giờ nào. Sau ngày biên độ 2,5–3%, thống kê ~26% ngày sau nguy hiểm.
-Điều kiện chạy lại: có 1 ngày biên độ <1,5% và giá đi ngang trên 3.700 (tối thiểu trên 3.641), không có nhịp 60$ một mạch trong 24h, Hormuz không leo thang thêm.
+Thị trường loạn: 2 ngày biên độ ≥2,5% liên tiếp và hôm nay lại có nhịp rơi 60$+. Xu hướng giảm, giá chỉ cách đáy 3.635 khoảng 50$, thủng là vượt sức chịu bot. Iran có thể làm giá giật bất cứ giờ nào.
+Điều kiện chạy lại: có 1 ngày biên độ <1,5%, giá đi ngang và giữ trên 3.635 (tốt hơn là lấy lại 3.700), không có nhịp 60$ một mạch trong 24h, Iran không leo thang.
 
 Nguồn:
+https://invezz.com/news/2026/12/14/gold-price-today-slips-0-8-as-key-central-banks-decisions-loom/
+https://www.fxstreet.com/news/gold-struggles-to-attract-buyers-amid-hawkish-fed-outlook-strong-us-dollar-202612141109
+https://finance.yahoo.com/markets/commodities/articles/gold-price-today-gold-falls-111000549.html
 https://www.fxleaders.com/news/2026/12/12/gold-price-forecast-xau-usd-rebounds-to-3730-ahead-of-central-bank-week/
-https://roboforex.com/beginners/analytics/forex-forecast/gold/xau-usd-gold-weekly-forecast-2026-12-11/
-https://energynewsbeat.co/crude-oil/iran-says-mines-hit-five-tankers-in-hormuz-and-israels-new-prime-minister-faces-his-first-test/
-https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html
-https://www.federalreserve.gov/newsevents/2026-december.htm
-https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026
+https://www.iranintl.com/en/liveblog/202612126297
 
 Chỉ đánh giá rủi ro cho bot lưới, không phải khuyến nghị mua/bán.
