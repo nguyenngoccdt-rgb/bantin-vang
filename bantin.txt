@@ -1,37 +1,41 @@
-BẢN TIN VÀNG tối 14/12 (24h tới, đến 18:45 15/12) – RỦI RO 4/5 – NÊN TẮT BOT CẢ 24H TỚI (đến 18:45 15/12)
-Biên độ hôm qua (thứ Sáu 11/12): 2,7% (~100$, 3.641–3.741) → 24h tới nguy hiểm ~26% – THỊ TRƯỜNG LOẠN: 2 ngày biên độ ≥2,5% trong 5 phiên (10/12: ~4,4%; 11/12: 2,7%) + hôm nay 14/12 đã có nhịp rơi ~60–65$ một mạch
+BẢN TIN VÀNG sáng 15/12 (24h tới, đến 06:45 16/12) – RỦI RO 5/5 – NÊN TẮT BOT CẢ 24H TỚI (đến 06:45 16/12)
+Biên độ hôm qua (thứ Hai 14/12): 2,6% (~95$, 3.654–3.749) → 24h tới nguy hiểm ~26% – THỊ TRƯỜNG LOẠN: 3 ngày biên độ ≥2,5% trong 5 phiên (10/12 ~4,4%; 11/12 2,7%; 14/12 2,6%) + 24h qua đã rơi ~95$ gần một mạch (3.749 → 3.654)
 
 GIÁ & XU HƯỚNG
-Đầu tuần vàng lên ~3.750 rồi bị bán mạnh, rơi một mạch về ~3.680 trong phiên châu Á–Âu 14/12 (giảm ~57$, −1,5% so với đóng cửa thứ Sáu 3.738). Xu hướng H4 và D1 đều GIẢM. USD (DXY ~105,7) sát đỉnh 21 tháng, lợi suất 10 năm Mỹ ~4,90%, thị trường đặt ~83% khả năng Fed tăng lãi tiếp tháng 1. Lợi suất 30 năm, dầu, giá vàng Thượng Hải: chưa có dữ liệu mới.
+14/12 vàng bị bán từ 3.749 về đáy 3.654, đóng ~3.665 (−1,7%, giảm 3 phiên liền). Sáng 15/12 phiên châu Á quanh 3.655–3.665. Xu hướng H4 và D1 đều GIẢM. USD (DXY ~105,7) sát đỉnh 21 tháng; CME đặt ~83% khả năng Fed tăng lãi tháng 1. Lợi suất 10 năm/30 năm: chưa có dữ liệu mới. Dầu bật lên từ đáy 4 tháng do Houthi tấn công Saudi. Vàng Thượng Hải: chưa có dữ liệu.
 
 CẢN & HỖ TRỢ
-Kháng cự 2: 3.800 (+115$) – vùng gãy xu hướng; phá lên → 3.850 (đỉnh 09/12), rổ SELL quá sức chịu
-Kháng cự 1: 3.740–3.750 (+60$) – đỉnh thứ Sáu, nơi bị bán sáng nay; vượt → 3.800 (~50$ một mạch)
-Cản gần: 3.700 (+15$) – số tròn vừa bị thủng
-Giá hiện tại: ~3.685
-Hỗ trợ 1: 3.635–3.641 (−45 đến −50$) – đáy thứ Sáu và đáy 04/12; rổ BUY mở quanh 3.685 tới đây đã ở tầng 9–10
-Hỗ trợ 2: 3.600 (−85$) – số tròn; thủng 3.635 là rơi tiếp về đây ~35–40$ nữa → VƯỢT sức chịu 58$, nguy cơ cháy
-Hỗ trợ 3: 3.550–3.570 (−115 đến −135$) – đáy 02/12 và cuối tháng 11; xa hơn là đáy năm 3.426 (25/11)
-Kịch bản nguy hiểm nhất cho bot: USD tiếp tục mạnh, vàng thủng 3.635 trong phiên Mỹ 14/12 hoặc phiên châu Á 15/12 (giống 11/12 và 19/11) → rơi một mạch về 3.600 → rổ BUY cháy. Chiều ngược lại: Mỹ/Israel tấn công Iran bất ngờ → vàng giật lên 3.750–3.800.
+Kháng cự 3: 3.748 (+88$) – đỉnh 14/12; vượt → 3.800
+Kháng cự 2: 3.700 (+40$) – số tròn vừa thủng; lấy lại → 3.748 (~50$ một mạch), rổ SELL lên tầng 8–9
+Kháng cự 1: 3.680–3.685 (+20$) – dải giữa Bollinger 20 ngày
+Giá hiện tại: ~3.660
+Hỗ trợ 1: 3.635–3.641 (−20 đến −25$) – đáy 11/12 và 04/12; thủng → 3.600 (~40$ một mạch), rổ BUY mở quanh 3.660 xuống tầng 10
+Hỗ trợ 2: 3.600 (−60$) – số tròn = đúng sức chịu 58$ của bot; thủng → 3.550–3.570
+Hỗ trợ 3: 3.550–3.570 (−90 đến −110$) – đáy 02/12 và cuối tháng 11; xa hơn 3.500 (dải dưới Bollinger), đáy năm 3.426
+Kịch bản nguy hiểm nhất cho bot: PPI 20:30 15/12 cao hoặc Bowman/Williams nói cứng → USD tăng, vàng thủng 3.635 → rơi một mạch về 3.600 hoặc thấp hơn → rổ BUY cháy. Bot né PPI nhưng KHÔNG né Bowman 19:00/22:00 và Williams 01:15. Chiều ngược lại: Mỹ/Israel đánh Iran bất ngờ → vàng giật lên 3.700–3.750.
 
 LỊCH 24H TỚI
-20:30 14/12 – Musalem (Fed St. Louis) phát biểu – ⚠️ bot không né
-14–15/12 – Thượng đỉnh G20 ở Doral (Mỹ), Trump gặp Tập Cận Bình bên lề, bàn gia hạn đình chiến thương mại (chưa có giờ) – ⚠️ bot không né
-Bất kỳ giờ nào – Trump nói có thể "kết thúc luôn" với Iran, đang cân nhắc đánh lại cơ sở hạt nhân – ⚠️ bot không né
-Xa hơn: 19:00, 21:00, 22:00 15/12 Bowman (Phó Chủ tịch Fed) và Williams (Fed New York) phát biểu (⚠️ không né); 20:30 15/12 PPI Mỹ (bot tự né); 20:30 16/12 Retail Sales (bot tự né); 17/12 ECB, BoE; 18/12 BoJ (có thể tăng lãi, ⚠️ không né); 04:57 19/12 đóng phiên cuối tuần (bot tự né).
+19:00 15/12 – Bowman (Phó Chủ tịch Fed) phát biểu – ⚠️ bot không né
+20:30 15/12 – PPI Mỹ – bot tự né
+20:30 15/12 – Empire State (NY) – ⚠️ bot không né (đi cùng giờ PPI)
+22:00 15/12 – Bowman phát biểu lần 2 – ⚠️ bot không né
+01:15 16/12 – Williams (Fed New York) phát biểu – ⚠️ bot không né
+Bất kỳ giờ nào – Iran/Hormuz, Houthi–Saudi – ⚠️ bot không né
+Xa hơn: 20:30 16/12 Retail Sales (bot tự né); 17/12 ECB, BoE; 18/12 BoJ (có thể tăng lãi, ⚠️ không né); 04:57 19/12 đóng phiên cuối tuần (bot tự né).
 
 ĐIỂM NÓNG ĐỊA CHÍNH TRỊ
-14/12: Trump nói sẽ phủ quyết luật quốc phòng nếu nó hạn chế tấn công Iran, và Mỹ "có thể tấn công để kết thúc tất cả"; Axios: Trump cân nhắc đánh lại cơ sở hạt nhân Iran, sắp gặp Thủ tướng Israel Eisenkot. Iran nói 5 tàu trúng mìn ở Hormuz, Mỹ bác bỏ. Hormuz vẫn căng.
+Houthi tiếp tục tấn công Saudi, lo ngại nguồn dầu qua eo Bab al-Mandab, dầu bật tăng. Trump đang cân nhắc đánh lại Iran, dự kiến gặp Thủ tướng Israel Eisenkot ở Mar-a-Lago trước năm mới (chưa có ngày). Hormuz vẫn căng, chưa có đàm phán sắp công bố.
 
 LÝ DO CHẤM ĐIỂM
-Thị trường loạn: 2 ngày biên độ ≥2,5% liên tiếp và hôm nay lại có nhịp rơi 60$+. Xu hướng giảm, giá chỉ cách đáy 3.635 khoảng 50$, thủng là vượt sức chịu bot. Iran có thể làm giá giật bất cứ giờ nào.
-Điều kiện chạy lại: có 1 ngày biên độ <1,5%, giá đi ngang và giữ trên 3.635 (tốt hơn là lấy lại 3.700), không có nhịp 60$ một mạch trong 24h, Iran không leo thang.
+Thị trường loạn nặng: 3 ngày biên độ ≥2,5% trong 4 phiên, 14/12 rơi ~95$, xu hướng giảm rõ, giá chỉ cách đáy 3.635 khoảng 25$ và cách 3.600 đúng ~58$. Tối nay có PPI kẹp giữa 3 lượt phát biểu Fed bot không né.
+Điều kiện chạy lại: có 1 ngày biên độ <1,5%, giá đi ngang và giữ trên 3.635 (tốt hơn là lấy lại 3.700), không có nhịp 60$ một mạch trong 24h.
 
 Nguồn:
-https://invezz.com/news/2026/12/14/gold-price-today-slips-0-8-as-key-central-banks-decisions-loom/
-https://www.fxstreet.com/news/gold-struggles-to-attract-buyers-amid-hawkish-fed-outlook-strong-us-dollar-202612141109
-https://finance.yahoo.com/markets/commodities/articles/gold-price-today-gold-falls-111000549.html
-https://www.fxleaders.com/news/2026/12/12/gold-price-forecast-xau-usd-rebounds-to-3730-ahead-of-central-bank-week/
-https://www.iranintl.com/en/liveblog/202612126297
+https://www.fxstreet.com/news/gold-slumps-to-near-3-650-on-hawkish-fed-stance-us-ppi-data-looms-202612142326
+https://www.kitco.com/price/precious-metals
+https://tradingeconomics.com/commodity/gold
+https://investing.com/news/stock-market-news/ppi-data-and-fed-speakers-headline-tuesdays-us-economic-calendar-93CH-5085758
+https://finscans.com/news/2026/12/14/gold-slips-to-3685-as-us-dollar-nears-21-month-high-of-10576
+https://www.ibtimes.co.uk/trump-eisenkot-meeting-iran-strike-plans-1838663
 
 Chỉ đánh giá rủi ro cho bot lưới, không phải khuyến nghị mua/bán.
