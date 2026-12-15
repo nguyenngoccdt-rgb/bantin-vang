@@ -1,40 +1,40 @@
-BẢN TIN VÀNG tối 15/12 (24h tới, đến 18:45 16/12) – RỦI RO 4/5 – NÊN TẮT BOT CẢ 24H TỚI (đến 18:45 16/12)
-Biên độ hôm qua (thứ Hai 14/12): 2,6% (~95$, 3.654–3.749) → 24h tới nguy hiểm ~26% – THỊ TRƯỜNG LOẠN: 3 ngày biên độ ≥2,5% trong 5 phiên gần nhất (10/12 ~4,4%; 11/12 2,7%; 14/12 2,6%)
+BẢN TIN VÀNG sáng 16/12 (24h tới, đến 06:45 17/12) – RỦI RO 4/5 – NÊN TẮT BOT CẢ 24H TỚI (đến 06:45 17/12)
+Biên độ hôm qua (thứ Ba 15/12): 1,6% (~61$, 3.652–3.713) → 24h tới nguy hiểm ~9% – THỊ TRƯỜNG LOẠN: 3 ngày biên độ ≥2,5% trong 5 phiên gần nhất (10/12 ~4,4%; 11/12 2,7%; 14/12 2,6%)
 
 GIÁ & XU HƯỚNG
-Sau cú rơi 14/12 về 3.654, hôm nay 15/12 vàng hồi ~50$ lên vùng 3.700–3.708 (+0,9%), chưa có nhịp 60$ một mạch trong 24h qua. H4 đang hồi kỹ thuật nhưng D1 vẫn GIẢM (giảm 3 phiên trước đó, dưới 3.750). USD (DXY ~105,9) vừa chạm 106, đỉnh 21 tháng; thị trường đặt ~85% khả năng Fed tăng lãi tháng 1. Lợi suất 10 năm dưới 4,85% (đang giảm nhẹ), 30 năm: chưa có dữ liệu. Dầu Brent ~84,8$ do Houthi và Hormuz. Trung Quốc mua vàng tháng thứ 25 liên tiếp; giá Thượng Hải: chưa có dữ liệu.
+Vàng hồi từ đáy 3.652 lên 3.713 ngày 15/12 dù PPI lõi nóng (+0,4% so với dự báo 0,2%), đầu phiên Á 16/12 giữ quanh 3.700. Không có nhịp 60$ một mạch trong 24h qua. H4 hồi kỹ thuật, D1 vẫn GIẢM (đỉnh thấp dần, dưới SMA50 ~3.925). DXY ~106, đỉnh 21 tháng; thị trường đặt ~85% khả năng Fed tăng lãi tháng 1. Lợi suất Mỹ hạ nhẹ (10 năm, 30 năm: chưa có số chính xác). Dầu giảm về thấp nhất từ tháng 8. Thượng Hải: chưa có dữ liệu.
 
 CẢN & HỖ TRỢ
-Kháng cự 3: 3.800 (+100$) – số tròn, mục tiêu nếu PPI yếu; vượt → 3.825
-Kháng cự 2: 3.737–3.750 (+40 đến +50$) – SMA50 H4 và đỉnh 14/12; phá lên → 3.800 (~50$ một mạch), rổ SELL lên tầng 9–10
-Kháng cự 1: 3.705–3.710 (+5 đến +10$) – đỉnh hôm nay, SMA21 H4
+Kháng cự 3: 3.800 (+100$) – số tròn; vượt → 3.840–3.850 (đỉnh 10/12)
+Kháng cự 2: 3.740–3.750 (+40 đến +50$) – hỗ trợ cũ thành cản, đỉnh 14/12; phá lên → 3.800 (~50$ một mạch), rổ SELL mở quanh 3.700 lên tầng 10, sát ngưỡng cháy
+Kháng cự 1: 3.713 (+13$) – đỉnh 15/12
 Giá hiện tại: ~3.700
-Hỗ trợ 1: 3.676 (−25$) – SMA100 H4; thủng → 3.654 (~20$ nữa)
-Hỗ trợ 2: 3.636–3.654 (−45 đến −65$) – đáy 14/12, đường xu hướng 3.642, đáy 11/12; thủng → 3.600 (~40$ một mạch), rổ BUY mở quanh 3.700 xuống quá tầng 10 = CHÁY
-Hỗ trợ 3: 3.600 (−100$) – số tròn; thủng → 3.565–3.580 rồi 3.500 (đáy tháng 11)
-Kịch bản nguy hiểm nhất cho bot: PPI 20:30 15/12 cao → USD vượt 106, vàng quay đầu từ 3.700 thủng 3.654 → rơi một mạch về 3.600 (~100$). Bot né PPI nhưng sau khi mở khóa vẫn có Bowman 22:00 và Williams 01:15 nói cứng. Chiều ngược lại: PPI mềm hoặc Mỹ đánh Iran → vàng giật thẳng 3.750–3.800, rổ SELL nguy hiểm.
+Hỗ trợ 1: 3.675–3.685 (−15 đến −25$) – giữa dải Bollinger D1
+Hỗ trợ 2: 3.641–3.654 (−46 đến −59$) – đáy 11/12, 14/12, 15/12; thủng → 3.600 rồi 3.570 (đáy 2/12), ~70–80$ một mạch nữa; rổ BUY mở quanh 3.700 xuống 3.641 = đúng ngưỡng ~58$ = CHÁY
+Hỗ trợ 3: 3.570–3.600 (−100 đến −130$) – thủng → 3.500 rồi 3.426 (đáy năm 25/11)
+Kịch bản nguy hiểm nhất cho bot: Retail Sales mạnh + Bowman nói cứng tối 16/12 → USD vượt 106, vàng thủng cụm đáy 3.641–3.654 (đã test 3 lần) → rơi thẳng về 3.600–3.570. Bot né Retail Sales nhưng mở khóa lúc Bowman 21:00 và PMI 21:45. Chiều ngược lại: Iran–Mỹ có thỏa thuận mở lại Hormuz hoặc Mỹ đánh Iran → vàng giật 3.750–3.800, rổ SELL nguy hiểm.
 
 LỊCH 24H TỚI
-19:00 15/12 – Bowman (Phó Chủ tịch Fed giám sát) phát biểu – ⚠️ bot không né
-20:30 15/12 – PPI Mỹ tháng 11 – bot tự né
-20:30 15/12 – Empire State (NY) – ⚠️ bot không né (cùng giờ PPI)
-22:00 15/12 – Bowman điều trần trước Thượng viện – ⚠️ bot không né
-01:15 16/12 – Williams (Fed New York) phát biểu – ⚠️ bot không né
-Bất kỳ giờ nào – Iran/Hormuz, Houthi–Saudi – ⚠️ bot không né
-Xa hơn: 20:30 16/12 Retail Sales (bot tự né), 21:00 16/12 Bowman (⚠️ không né), 21:45 16/12 PMI; 17/12 ECB, BoE tăng lãi (⚠️ không né); 18/12 BoJ (⚠️ không né, có thể can thiệp yên); 04:57 19/12 đóng phiên cuối tuần (bot tự né).
+20:30 16/12 – Retail Sales Mỹ tháng 11 – bot tự né
+21:00 16/12 – Bowman (Phó Chủ tịch Fed giám sát) phát biểu chính sách tiền tệ – ⚠️ bot không né
+21:15 16/12 – Sản xuất công nghiệp Mỹ – ⚠️ bot không né
+21:45 16/12 – PMI sơ bộ S&P Global tháng 12 – ⚠️ bot không né
+22:00 16/12 – Chỉ số nhà ở NAHB – ⚠️ bot không né
+Bất kỳ giờ nào – Iran/Hormuz – ⚠️ bot không né
+Xa hơn: 19:00 17/12 BoE, 20:15 17/12 ECB (dự kiến tăng lãi, ⚠️ không né); 20:30 17/12 thất nghiệp tuần, Philly Fed (⚠️ không né); 18/12 BoJ (⚠️ không né); 04:57 19/12 đóng phiên cuối tuần (bot tự né).
 
 ĐIỂM NÓNG ĐỊA CHÍNH TRỊ
-Một tàu chở dầu trúng vật thể lạ ở eo Hormuz (UKMTO); Mỹ bắn hạ tàu drone Iran bị cho là đang rải thủy lôi. Trump bóng gió đánh cơ sở hạt nhân Pickaxe Mountain của Iran. Houthi bắn tên lửa đạn đạo và drone về Riyadh, bị đánh chặn. Ngoại trưởng Saudi và Iran gặp nhau nhưng chưa có thỏa thuận sắp công bố.
+Iran nói 8 tàu dầu trúng thủy lôi ở Hormuz trong 1 ngày, bác tuyên bố của Mỹ rằng eo biển an toàn; 2 tàu trúng nổ tối 14/12. Ngoại trưởng Iran đưa "kế hoạch 2 ngày": Mỹ quay lại thỏa thuận tháng 6 (do Pakistan làm trung gian) thì Hormuz mở lại trong 2 ngày. Đàm phán vẫn bế tắc, chưa có lịch công bố, nhưng tin thỏa thuận có thể ra bất ngờ (như 05/08). Trump nói muốn "giải quyết xong Iran".
 
 LÝ DO CHẤM ĐIỂM
-Thị trường vẫn loạn: 3 ngày biên độ ≥2,5% trong 5 phiên, xu hướng D1 giảm, USD đỉnh 21 tháng. Giá đang nằm giữa vùng nhạy cảm (3.654 dưới −45$, 3.750 trên +50$), PPI có thể đẩy đi một mạch cả 2 chiều. Hôm nay đã dịu hơn (biên độ ~1,5%) nên 4/5 thay vì 5/5.
-Điều kiện chạy lại: 1 ngày biên độ <1,5%, giá đi ngang giữ trên 3.654, không có nhịp 60$ một mạch trong 24h; sớm nhất xem lại ở bản tin 06:45 16/12 sau PPI.
+Vẫn THỊ TRƯỜNG LOẠN theo quy tắc (3 ngày ≥2,5% trong 5 phiên), D1 giảm, USD đỉnh 21 tháng. Giá cách cụm đáy 3.641–3.654 chỉ ~50–60$, đúng sức chịu của bot; tối nay có cụm tin Mỹ + Bowman, cộng rủi ro Hormuz 2 chiều. Hôm qua đã dịu (1,6%) nên 4/5, không phải 5/5.
+Điều kiện chạy lại: 1 ngày biên độ <1,5%, giá giữ trên 3.654 và không có nhịp 60$ một mạch. Theo quy tắc, 11/12 và 14/12 còn trong 5 phiên tới hết 17/12, nên sớm nhất có thể quay lại chạy từ bản tin 06:45 19/12 nếu 16–18/12 yên.
 
 Nguồn:
-https://www.fxstreet.com/news/gold-rebounds-toward-3-700-ahead-of-us-ppi-data-202612151054
-https://www.mitrade.com/insights/commodity-analysis/gold/gold-slides-below-3700-ahead-ppi
-https://www.mitrade.com/au/insights/commodity-analysis/gold-price/gold-price-outlook-december-15-2026
-https://ifttt.itbehere.com/2026/12/14/key-events-this-busy-week-ppi-retail-sales-pmis-oracle-and-central-banks-galore/
-https://www.thenationalnews.com/news/mena/2026/12/15/live-iran-war-houthis-saudi-arabia/
+https://www.kitco.com/news/article/2026-12-15/gold-price-trying-hold-support-around-3700-ppi-highlights-stubborn
+https://www.fxstreet.com/news/gold-rebounds-above-3-700-despite-fed-hike-bets-202612152328
+https://www.forex.com/en-us/news-and-analysis/gold-outlook-xau-usd-struggles-to-find-support-as-dollar-extends-rally/
+https://www.federalreserve.gov/newsevents/2026-december.htm
+https://www.africanews.com/2026/12/15/iran-says-strait-of-hormuz-could-reopen-if-us-abides-by-pakistan-brokered-deal/
 
 Chỉ đánh giá rủi ro cho bot lưới, không phải khuyến nghị mua/bán.
