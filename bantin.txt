@@ -1,37 +1,37 @@
-BẢN TIN VÀNG tối 16/12 (24h tới, đến 18:45 17/12) – RỦI RO 5/5 – NÊN TẮT BOT CẢ 24H TỚI (đến 18:45 17/12)
-Biên độ hôm qua (15/12): 1,6% (~61$) → 24h tới nguy hiểm ~9% – THỊ TRƯỜNG LOẠN: 3 ngày biên độ ≥2,5% trong 5 phiên (10/12, 11/12, 14/12)
+BẢN TIN VÀNG sáng 17/12 (24h tới, đến 06:45 18/12) – RỦI RO 5/5 – NÊN TẮT BOT CẢ 24H TỚI (đến 06:45 18/12)
+Biên độ hôm qua (16/12): 2,2% (~81$) → 24h tới nguy hiểm ~12% – THỊ TRƯỜNG LOẠN: 3 ngày biên độ ≥2,5% trong 5 phiên (10/12, 11/12, 14/12)
 
 GIÁ & XU HƯỚNG
-16/12 vàng rơi ~55$ từ đỉnh 3.706 về ~3.650 (−1,2%), sát ngưỡng 58$ của bot, do DXY lên 106,29 (đỉnh 21 tháng). H4 và D1 đều giảm. ~80% khả năng Fed tăng lãi tháng 1. Lợi suất 10 năm ~4,84%, 30 năm và Thượng Hải: chưa có dữ liệu.
+16/12 vàng rơi 3.707 → 3.625 (có nguồn ghi 3.613), đáy 2 tuần; sáng 17/12 quanh 3.650–3.665. Fed cứng (Williams, Musalem: còn tăng lãi), ~80% khả năng tăng lãi 27/01, DXY >106 (đỉnh năm), lợi suất 10 năm ~4,90%, Brent 86$ (+3,7%). H4, D1 giảm. Lợi suất 30 năm, Thượng Hải: chưa có dữ liệu.
 
 CẢN & HỖ TRỢ
-Kháng cự 2: 3.700–3.706 (+50$) – đỉnh 16/12; bật lên tới đây = ~55$ một mạch, rổ SELL mở quanh 3.650 lên tầng 10
-Kháng cự 1: 3.670–3.675 (+20$) – SMA20 ngày
-Giá hiện tại: ~3.650
-Hỗ trợ 1: 3.641–3.648 (−2 đến −10$) – đáy 11, 14, 15, 16/12, test lần 4; thủng → 3.600 rồi 3.570
-Hỗ trợ 2: 3.600 (−50$) – thủng → 3.565–3.582 (~25–40$ nữa)
-Hỗ trợ 3: 3.565–3.582 (−70 đến −85$) – thủng → 3.504–3.528, rồi 3.426 (đáy năm)
-Kịch bản nguy hiểm nhất cho bot: Retail Sales/Bowman tối nay nghiêng tăng lãi → thủng 3.641 → rơi thẳng 3.600–3.570 (~70–80$). Rổ BUY mở quanh 3.700 trong ngày đã âm ~50$, chỉ còn vài $ trước ngưỡng cháy. Ngược lại: tin Iran–Mỹ → vàng giật 3.700+, rổ SELL nguy hiểm.
+Kháng cự 2: 3.704–3.707 (+50$) – đỉnh 15–16/12; phá → 3.750 rồi 3.790, rổ SELL quá tầng 10
+Kháng cự 1: 3.670–3.693 (+15 đến +38$)
+Giá hiện tại: ~3.655
+Hỗ trợ 1: 3.640–3.650 (−5 đến −15$) – cụm đáy 11–16/12, đã bị xuyên, yếu
+Hỗ trợ 2: 3.613–3.626 (−30 đến −42$) – đáy 16/12; thủng → 3.530–3.550 (~70–90$ một mạch), rổ BUY quá tầng 10 = cháy
+Hỗ trợ 3: 3.505–3.530 (−125$) – thủng → 3.428 (đáy năm)
+Kịch bản nguy hiểm nhất: BoE/ECB cứng tối 17/12 đẩy lợi suất lên → thủng 3.613, rơi thẳng 3.550 (~100$). Ngược lại Iran tấn công tàu Mỹ → vàng giật 60$+ lên 3.707–3.750.
 
 LỊCH 24H TỚI
-20:30 16/12 – Retail Sales Mỹ – bot tự né
-21:00 16/12 – Bowman (Phó Chủ tịch Fed) nói về chính sách tiền tệ – ⚠️ bot không né
-21:15 16/12 – Sản xuất công nghiệp Mỹ – ⚠️ bot không né
-21:45 16/12 – PMI sơ bộ tháng 12 – ⚠️ bot không né
-Bất kỳ giờ nào – Iran/Hormuz, đàm phán Nga–Ukraine – ⚠️ bot không né
-Xa hơn: 19:00 17/12 BoE; 20:15 17/12 ECB (dự kiến tăng lãi); 20:30 17/12 thất nghiệp tuần, Philly Fed; 18/12 BoJ (đều ⚠️ không né); 04:57 19/12 đóng phiên cuối tuần (bot tự né).
+19:00 17/12 – BoE quyết định lãi suất – ⚠️ bot không né
+20:15 17/12 – ECB quyết định lãi suất – ⚠️ bot không né
+20:30 17/12 – Thất nghiệp tuần Mỹ, Philly Fed – ⚠️ bot không né
+20:45 17/12 – Họp báo Lagarde (ECB) – ⚠️ bot không né
+Bất kỳ giờ nào – Iran/Hormuz – ⚠️ bot không né
+Xa hơn: ~10:00 18/12 BoJ + họp báo Ueda (⚠️ không né); 18/12 đáo hạn phái sinh quý; 04:57 19/12 đóng phiên cuối tuần (bot tự né).
 
 ĐIỂM NÓNG ĐỊA CHÍNH TRỊ
-Tướng Iran dọa "tấn công phủ đầu" tàu Mỹ nếu phong tỏa tiếp tục; thêm 1 tàu dầu cháy phía đông Hormuz. Trump nói Iran muốn thỏa thuận nhưng chưa chắc có. Mỹ–Ukraine–Nga dự kiến gặp 16/12, chưa có kết quả.
+16/12 Iran nói 4 tàu dầu cháy ở Hormuz, tuyên bố "giai đoạn quản lý mới", dọa tấn công phủ đầu tàu Mỹ. 1 tàu bị bắn chìm gần Djibouti, tàu bị đánh ngoài khơi Saudi, Iraq; Houthi đánh nhà máy điện Saudi. Chưa có tin đàm phán Mỹ–Iran. Nga–Ukraine chưa đột phá.
 
 LÝ DO CHẤM ĐIỂM
-Thị trường loạn; giá nằm ngay trên cụm đáy test 4 lần, đúng lúc có cụm tin Mỹ + Bowman và USD đỉnh 21 tháng; thủng là đường rơi ~70–80$. Nâng từ 4/5 (sáng) lên 5/5.
-Chạy lại khi: 1 ngày biên độ <1,5%, giá giữ trên 3.641, không có nhịp 60$ một mạch. Sớm nhất xét từ bản tin 06:45 19/12 nếu 17–18/12 yên.
+Thị trường loạn; hôm qua rơi ~81$, giá sát đáy 2 tuần, USD đỉnh năm, Fed cứng, Trung Đông leo thang – cả hai chiều đều có thể chạy 60$+. Giữ 5/5.
+Chạy lại khi: 1 ngày biên độ <1,5%, giá giữ trên 3.613, không có nhịp 60$ một mạch. Sớm nhất xét từ bản tin 06:45 19/12 nếu 17–18/12 yên.
 
 Nguồn:
-https://www.fxstreet.com/news/gold-slips-over-1-as-us-dollar-hits-fresh-21-month-high-202612161100
-https://stocknow.ai/en/breaking-news/vzdapzajyyms9hmqtt5fhvhs/newsquawk-daily-us-opening-news-16th-december-2026
-https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-16-110925837.html
-https://www.federalreserve.gov/newsevents/2026-december.htm
+https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-decline-us-dollar-tests-yearly-highs-wall-street
+https://www.fxstreet.com/news/gold-tumbles-to-near-3-650-as-hawkish-fed-bets-pressure-bullion-202612162325
+https://www.usagold.com/daily-precious-metals-market-report-december-16-2026/
+https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out
 
 Chỉ đánh giá rủi ro cho bot lưới, không phải khuyến nghị mua/bán.
