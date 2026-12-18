@@ -1,36 +1,38 @@
-BẢN TIN VÀNG sáng 18/12 (24h tới, đến 06:45 19/12) – RỦI RO 4/5 – NÊN TẮT BOT CẢ 24H TỚI (đến 06:45 19/12)
-Biên độ hôm qua (17/12): ~1,9% (~70$, ước tính 3.650–3.720) → 24h tới nguy hiểm ~9% – THỊ TRƯỜNG LOẠN: 2 ngày biên độ ≥2,5% trong 5 phiên gần nhất (11/12, 14/12)
+BẢN TIN VÀNG tối 18/12 (24h tới, đến 06:45 19/12) – RỦI RO 4/5 – NÊN TẮT BOT CẢ 24H TỚI (đến 06:45 19/12)
+Biên độ hôm qua (17/12): ~1,9% (~70$) → 24h tới nguy hiểm ~9% – THỊ TRƯỜNG LOẠN: 2 ngày biên độ ≥2,5% trong 5 phiên (11/12, 14/12) + trong ngày 18/12 vàng đã rơi một mạch ~65–70$
 
 GIÁ & XU HƯỚNG
-17/12 vàng bật từ đáy 2 tuần 3.613 (16/12) lên đỉnh 3.720, đóng quanh 3.690. Sáng 18/12 quanh 3.695. Bật do mua bù bán khống, USD hạ nhiệt. D1 vẫn giảm (dưới SMA100 ~4.105), H4 hồi kỹ thuật. DXY ~106, lợi suất 10 năm ~4,99%, Brent gần 90$. ~84% khả năng Fed tăng lãi 27/01. Lợi suất 30 năm, Thượng Hải: chưa có dữ liệu.
+Sáng 18/12 vàng lên đỉnh ~3.718, sau khi BoJ tăng lãi lên 1,50% (cao nhất 31 năm) thì rơi liền mạch qua phiên Á–Âu về ~3.645–3.650 (khoảng 16:00–18:00 18/12), mất ~1,7% trong ngày, hướng tới tuần giảm thứ 2. Hợp đồng tương lai tháng 2: 3.731,8 → 3.665,6 (~66$). D1 giảm, H4 mất trọn nhịp hồi 17/12. DXY ~106 (gần đỉnh 21 tháng), lợi suất 10 năm ~4,9–5%, Brent ~90$, ~85% khả năng Fed tăng lãi 27/01. Lợi suất 30 năm, Thượng Hải: chưa có dữ liệu.
 
 CẢN & HỖ TRỢ
-Kháng cự 2: 3.745–3.760 (+50 đến +65$) – phá lên → 3.800–3.820, rổ SELL có thể quá tầng 10
-Kháng cự 1: 3.705–3.720 (+10 đến +25$) – đỉnh 17/12
-Giá hiện tại: ~3.695
-Hỗ trợ 1: 3.660–3.670 (−25 đến −35$) – thủng → 3.613–3.625 (~45$ một mạch), rổ BUY xuống tầng 8–9
-Hỗ trợ 2: 3.613–3.625 (−70 đến −80$) – đáy 16/12; thủng → 3.565–3.580 (~50$ nữa), tính từ giá hiện tại đã quá 58$ = cháy
-Hỗ trợ 3: 3.505–3.530 (−170$) – thủng → 3.426 (đáy năm)
-Kịch bản nguy hiểm nhất: BoJ/Ueda cứng hơn dự kiến làm lợi suất toàn cầu vọt → vàng mất nhịp hồi, rơi 3.695 → 3.613 (~80$) ngay phiên Á–Âu. Ngược lại Iran tấn công tàu Mỹ → vàng giật 60$+ lên 3.760.
+Kháng cự 3: 3.740–3.760 (+90 đến +110$) – phá lên → 3.800–3.820
+Kháng cự 2: 3.718–3.732 (+70 đến +80$) – đỉnh 18/12, quá sức chịu 58$ nếu bật một mạch
+Kháng cự 1: 3.690–3.700 (+40 đến +50$) – vùng gãy sáng 18/12, rổ SELL tầng 8–9 nếu vàng bật thẳng
+Giá hiện tại: ~3.650 (chưa có giá đúng 18:45)
+Hỗ trợ 1: 3.636–3.640 (−10 đến −15$) – đáy 17/12; thủng → 3.613–3.620 (~25$ nữa)
+Hỗ trợ 2: 3.605–3.613 (−40 đến −45$) – đáy tháng 12; thủng → 3.565–3.580 (~85$ tính từ giá hiện tại = quá 58$, cháy)
+Hỗ trợ 3: 3.511–3.528 (−125$) – thủng → 3.426 (đáy năm)
+Kịch bản nguy hiểm nhất cho bot: phiên Mỹ tối 18/12 (đáo hạn phái sinh quý, thanh khoản cuối tuần mỏng) đẩy vàng thủng 3.636 rồi 3.605 → rơi tiếp tới 3.565–3.580. Chiều ngược lại: Iran tấn công tàu Mỹ → vàng giật 60$+ lên 3.710–3.720.
 
 LỊCH 24H TỚI
-10:00 18/12 (giờ có thể lệch) – BoJ quyết định lãi suất, dự kiến tăng lên 1,50% – ⚠️ bot không né
-~13:30 18/12 – Họp báo thống đốc BoJ Ueda – ⚠️ bot không né
-Phiên Mỹ 18/12 – Đáo hạn phái sinh quý – ⚠️ bot không né
+Tối 18/12 phiên Mỹ – Đáo hạn hợp đồng phái sinh quý (thứ Sáu thứ 3 của tháng 12) – ⚠️ bot không né
+Tối 18/12 – Phát biểu quan chức Fed (nếu có): chưa có dữ liệu lịch cụ thể – ⚠️ bot không né
 Bất kỳ giờ nào – Iran/Hormuz, tấn công tàu Mỹ – ⚠️ bot không né
 04:57 19/12 – Đóng phiên cuối tuần – bot tự né
-Xa hơn: tuần 21–25/12 thanh khoản mỏng dịp Giáng sinh, dễ có cú giật bất thường.
+Xa hơn: 23/12 PCE tháng 11 (bot tự né); tuần 21–25/12 thanh khoản mỏng dịp Giáng sinh, dễ có cú giật bất thường.
 
 ĐIỂM NÓNG ĐỊA CHÍNH TRỊ
-17/12 Reuters: Iran đánh ít nhất 8 tàu dầu trong 24 giờ (nhiều nhất từ 02/2026). IRGC tuyên bố "giai đoạn quản lý mới" eo biển, dọa tấn công phủ đầu tàu Mỹ thực thi phong tỏa. Chưa có tin đàm phán Mỹ–Iran.
+Iran đánh ít nhất 8 tàu dầu trong 24 giờ, kỷ lục một ngày, lan ra phía Oman ngoài eo Hormuz, nói là trả đũa phong tỏa của Mỹ. Ngoại trưởng Iran: muốn "kết thúc chiến tranh trong danh dự" nhưng không lùi bước. Chưa có tin đàm phán hay hạn chót Mỹ–Iran. Dầu hướng tới tuần tăng ~5%.
 
 LÝ DO CHẤM ĐIỂM
-Hạ 5→4 vì 17/12 hồi có trật tự. Vẫn THỊ TRƯỜNG LOẠN (11/12, 14/12 ≥2,5%), có BoJ ban ngày không né, Trung Đông leo thang mạnh nhất năm, Fed cứng – cả hai chiều đều có thể chạy 60$+.
-Chạy lại khi: 1 ngày biên độ <1,5%, giá giữ trên 3.613, không có nhịp 60$ một mạch. Sớm nhất xét từ bản tin 06:45 21/12 (thứ Hai).
+Vẫn THỊ TRƯỜNG LOẠN (11/12, 14/12 ≥2,5%) và vừa có nhịp rơi ~65–70$ trong ngày 18/12 – đúng mức làm cháy bot. Giá đang sát hỗ trợ 3.636/3.605, thủng là còn chỗ rơi 80$+. Ngân hàng trung ương toàn cầu đồng loạt cứng (Fed, ECB, BoJ), Trung Đông leo thang. Chỉ còn khoảng 10 giờ giao dịch trước khi đóng phiên cuối tuần nên lợi ích chạy bot thấp, rủi ro cao.
+Chạy lại khi: 1 ngày biên độ <1,5%, giá giữ trên 3.605, không có nhịp 60$ một mạch. Sớm nhất xét từ bản tin 06:45 21/12 (thứ Hai) – lưu ý đầu tuần mở cửa có thể nhảy giá.
 
 Nguồn:
-https://www.kitco.com/news/article/2026-12-17/gold-and-silver-rebound-us-dollar-eases-wall-street-surges-despite-elevated
-https://www.fxstreet.com/news/gold-rebounds-to-near-3-700-on-weaker-us-dollar-hawkish-fed-expectations-cap-gains-202612172320
-https://www.marinelink.com/news/iran-strikes-eight-tankers-hours-545184
+https://invezz.com/news/2026/12/18/gold-price-today-second-weekly-fall-fed-boj-rate-hikes/
+https://gulfnews.com/business/retail/gold-slips-as-japans-rate-hike-fuels-global-tightening-1.500788628
+https://www.mitrade.com/insights/commodity-analysis/gold/gold-rebounds-above-3700-ecb-hikes
+https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll
+https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html
 
 Chỉ đánh giá rủi ro cho bot lưới, không phải khuyến nghị mua/bán.
