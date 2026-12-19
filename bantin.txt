@@ -1,33 +1,35 @@
-BẢN TIN VÀNG tối 19/12 (24h tới, đến 18:45 20/12) – RỦI RO 2/5 – THỊ TRƯỜNG ĐÓNG CỬA, GIỮ NGUYÊN TRẠNG THÁI BOT, XÉT CHẠY LẠI Ở BẢN TIN 18:45 20/12
-Biên độ hôm qua (18/12): ~2,0% (~73$) → ngày giao dịch kế tiếp nguy hiểm ~9–12%. Tuần qua loạn (18/12 rơi một mạch ~65–70$ sau BoJ); 24h tới không giao dịch.
+BẢN TIN VÀNG sáng 20/12 (24h tới, đến 06:45 21/12) – RỦI RO 2/5 – THỊ TRƯỜNG ĐÓNG CỬA, GIỮ NGUYÊN TRẠNG THÁI BOT, QUYẾT ĐỊNH CHẠY LẠI Ở BẢN TIN 18:45 20/12
+Biên độ ngày gần nhất (18/12): ~2,0% (~73$) → ngày giao dịch kế tiếp nguy hiểm ~9–12%. Tuần qua loạn (18/12 rơi một mạch ~65–70$ sau BoJ).
 
-LƯU Ý: Vàng đóng cửa từ ~04:57 19/12, mở lại ~06:00 21/12. Cả 24h tới bot không khớp lệnh. Rủi ro duy nhất: tin cuối tuần gây NHẢY GIÁ (gap) lúc mở cửa 06:00 21/12.
+LƯU Ý: Vàng đóng cửa từ ~04:57 19/12, mở lại ~06:00 21/12. Từ giờ tới 06:00 21/12 bot không khớp lệnh. Rủi ro duy nhất trong 24h tới: NHẢY GIÁ (gap) và giãn spread lúc mở cửa 06:00–07:00 21/12.
 
 GIÁ & XU HƯỚNG
-Đóng tuần ~3.657 (−0,97% ngày 18/12, −1,99% cả tuần), tuần giảm thứ 2, đáy 2 tuần. D1, H4 giảm. DXY ~106,2 sát đỉnh 21 tháng, lợi suất 10 năm ~4,9–5%, 30 năm: chưa có dữ liệu. Brent ~89,5$. ~85% khả năng Fed tăng lãi 27/01.
+Đóng tuần ~3.657 (−0,97% ngày 18/12, −1,99% cả tuần), tuần giảm thứ 2, đáy 2 tuần. D1 và H4 giảm. DXY ~106,2 sát đỉnh 21 tháng, lợi suất 10 năm ~4,9–5%, 30 năm: chưa có dữ liệu. Thị trường nghiêng về khả năng Fed tăng lãi 27/01. Không có dữ liệu giá mới vì cuối tuần.
 
 CẢN & HỖ TRỢ
-Kháng cự 2: 3.709–3.718 (+52 đến +61$) – đỉnh 18/12; phá → 3.850, gap/bật cỡ này sát hoặc quá sức chịu 58$ của rổ SELL
-Kháng cự 1: 3.681–3.694 (+24 đến +37$) – rổ SELL lên tầng 5–7 nếu bật thẳng
+Kháng cự 2: 3.709–3.718 (+52 đến +61$) – đỉnh 18/12; phá → 3.770 rồi 3.850, nhịp bật cỡ này sát hoặc quá sức chịu 58$ của rổ SELL
+Kháng cự 1: 3.681–3.694 (+24 đến +37$) – bật thẳng lên đây rổ SELL lên tầng 5–7
 Giá hiện tại: ~3.657 (đóng tuần)
 Hỗ trợ 1: 3.640–3.645 (−12 đến −17$) – đáy 16 và 18/12; thủng → 3.611 (~30$ nữa)
 Hỗ trợ 2: 3.611 (−46$) – đáy tháng 12; thủng → 3.600 rồi 3.500, tính từ giá đóng tuần >58$ = cháy rổ BUY
-Kịch bản nguy hiểm nhất: mở cửa 06:00 21/12 gap + nối đà giảm thủng 3.640 rồi 3.611 trong phiên châu Á thanh khoản mỏng. Ngược lại: tin chiến sự cuối tuần làm vàng gap tăng qua 3.694–3.718.
+Kịch bản nguy hiểm nhất: mở cửa 06:00 21/12 gap giảm + nối đà thủng 3.640 rồi 3.611 trong phiên châu Á thanh khoản mỏng (USD mạnh, kỳ vọng Fed tăng lãi). Ngược lại: tin chiến sự cuối tuần làm vàng gap tăng qua 3.694–3.718.
 
 LỊCH 24H TỚI
 Không có sự kiện kinh tế (cuối tuần).
 ⚠️ Tin chiến sự Iran/Houthi/Saudi cuối tuần – bot không né.
-Xa hơn: 06:00 21/12 mở cửa tuần mới, rủi ro gap – ⚠️ bot không né. Tuần Giáng sinh thanh khoản mỏng; TT Israel Eisenkot dự kiến gặp TT Trump tuần tới.
+06:00 21/12 – mở cửa tuần mới, rủi ro gap, spread giãn – ⚠️ bot không né.
+Xa hơn: tuần Giáng sinh thanh khoản mỏng, dễ giật mạnh; lịch dữ liệu Mỹ tuần tới: chưa có dữ liệu chi tiết, sẽ cập nhật bản tin 18:45 20/12.
 
 ĐỊA CHÍNH TRỊ (24h qua)
-19/12: Mỹ trừng phạt mới dầu mỏ/hóa dầu Iran. Houthi đánh nhà máy điện Jazan và cơ sở năng lượng Saudi (lọc dầu Riyadh). Iran nói đang "phá phong tỏa" của Mỹ, tấn công tàu cao nhất tháng; lưu lượng Hormuz thấp hơn trước chiến tranh ~80%. 8 nước họp ở Berlin kêu gọi đảm bảo đi lại Hormuz, Bab al-Mandeb. Dầu có thể tăng khi mở cửa, kéo vàng 2 chiều.
+Houthi tuyên bố mọi cảng Biển Đỏ của Saudi là mục tiêu, đáp trả việc liên quân Saudi đánh cảng Ras Isa (Yemen) ngày 19/12. Trước đó Houthi đánh nhà máy điện Jazan, cơ sở năng lượng Saudi; Mỹ trừng phạt mới dầu Iran. Chưa thấy tin sốc mới trong đêm 19–20/12. Dầu có thể nhảy giá khi mở cửa, kéo vàng 2 chiều.
 
 LÝ DO CHẤM ĐIỂM
-2/5 vì 24h tới thị trường đóng, bot không thể cháy trong khung này. Nhưng tuần qua loạn, xu hướng giảm, giá đóng sát hỗ trợ 3.640, chiến sự leo thang → rủi ro gap 06:00 21/12 cao. Ai đang tắt bot theo bản tin sáng 19/12: GIỮ TẮT. Bản tin 18:45 20/12 sẽ quyết định có chạy lại từ 06:00 21/12.
+2/5 vì gần trọn 24h tới thị trường đóng, bot không thể cháy trước 06:00 21/12. Nhưng xu hướng giảm, giá đóng sát hỗ trợ 3.640, chiến sự Saudi–Houthi leo thang → rủi ro gap lúc mở cửa. Ai đang tắt bot: GIỮ TẮT, chờ bản tin 18:45 20/12. Nếu chạy lại, nên để qua 07:00 21/12 cho spread và giá mở cửa ổn định.
 
 Nguồn:
+https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons
+https://usnews.com/news/world/articles/2026-12-19/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation
 https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300
-https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/
-https://www.nationthailand.com/business/trading-investment/40074724
+https://www.fxempire.com/forecasts/article/gold-weekly-forecast-central-bank-buying-meets-fed-hike-pressure-1652182
 
 Chỉ đánh giá rủi ro cho bot lưới, không phải khuyến nghị mua/bán.
