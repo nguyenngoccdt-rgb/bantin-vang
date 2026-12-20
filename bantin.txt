@@ -1,37 +1,34 @@
 BẢN TIN VÀNG tối 20/12 (24h tới, đến 18:45 21/12) – RỦI RO 3/5 – CÂN NHẮC GIẢM LOT
-Biên độ hôm qua (phiên thứ Sáu 18/12): 1,8% (~65$) → 24h tới nguy hiểm ~9%
+Biên độ hôm qua (thứ Sáu 18/12): 1,8% (~65$) → 24h tới nguy hiểm ~9%
 
 GIÁ & XU HƯỚNG
-Vàng giao ngay đóng tuần 3.657 (−1,0% ngày thứ Sáu, −2,0% cả tuần), tuần giảm thứ 2 liên tiếp, sát đáy tháng 12. Thứ Sáu 18/12 vàng rơi một mạch từ 3.719 xuống 3.654 (~65$). Tuần qua: đỉnh 3.748 (thứ Hai), đáy 3.613 (thứ Tư). Xu hướng D1 và H4 đều GIẢM: Fed tăng lãi suất 09/12, thị trường đặt >80% khả năng Fed tăng tiếp tháng 1, BoJ tăng lãi lên 1,5% (hiệu lực 21/12), DXY 106,29, lợi suất Mỹ 10 năm ~4,98%. Lợi suất 30 năm, dầu và giá vàng Thượng Hải: chưa có dữ liệu. Cuối tuần thị trường đóng cửa, sẽ mở lại khoảng 06:00 21/12.
+Vàng đóng tuần 3.657 (−2,0% cả tuần, tuần giảm thứ 2 liên tiếp). Thứ Sáu rơi một mạch 3.719 → 3.654 (~65$). Tuần qua: đỉnh 3.748, đáy 3.613. D1 và H4 đều GIẢM: Fed nghiêng tăng lãi tháng 1 (>80%), BoJ tăng lãi 1,5%, DXY 106,3, lợi suất 10 năm ~4,98%. Lợi suất 30 năm, dầu, vàng Thượng Hải: chưa có dữ liệu. Thị trường mở lại khoảng 06:00 21/12.
 
 CẢN & HỖ TRỢ
-Kháng cự 3: 3.794 (+137$) – đỉnh vùng tuần trước, phá lên → 3.850
-Kháng cự 2: 3.748 (+91$) – đỉnh 14/12, phá lên → 3.794 (~45$), rổ SELL có thể chạm tầng 9–10
-Kháng cự 1: 3.719 (+62$) – đỉnh 18/12, chạy một mạch từ 3.657 lên đây đã ~62$ = vượt sức chịu bot
+Kháng cự 2: 3.748 (+91$) – phá lên → 3.794 (~45$ thêm)
+Kháng cự 1: 3.719 (+62$) – đỉnh 18/12; chạy thẳng lên đây đã vượt sức chịu 58$ của rổ SELL
 Giá hiện tại: 3.657
-Hỗ trợ 1: 3.654 / 3.640 (−3$ / −17$) – đáy thứ Sáu và vùng đóng cửa thấp nhất tuần
-Hỗ trợ 2: 3.613 (−44$) – đáy 2 tuần (16/12), thủng → 3.600 (thêm ~13$), tổng ~57$ một mạch, rổ BUY xuống tầng 10, sát cháy
-Hỗ trợ 3: 3.600 (−57$) – số tròn, mốc nhiều nhà phân tích coi là ranh giới xu hướng; thủng → 3.538 (đáy 20/11, thêm ~60$) → cháy chắc chắn nếu không hồi
-Kịch bản nguy hiểm nhất cho bot: rổ BUY mở ngay đầu tuần, vàng gap giảm hoặc trượt tiếp từ 3.654 qua 3.613 rồi thủng 3.600 về 3.538 (~120$) trong phiên châu Á/Âu thanh khoản mỏng mùa Giáng sinh. Ngược lại, tin Iran leo thang cuối tuần có thể làm vàng gap TĂNG mạnh lúc mở cửa, giết rổ SELL.
+Hỗ trợ 1: 3.654 (−3$) – đáy thứ Sáu, thủng → 3.613 (~41$)
+Hỗ trợ 2: 3.613 (−44$) – đáy 2 tuần, thủng → 3.600; tổng ~57$ một mạch, rổ BUY xuống tầng 10, sát cháy
+Hỗ trợ 3: 3.600 (−57$) – số tròn then chốt, thủng → 3.538 (đáy 20/11, thêm ~60$) → cháy nếu không hồi
+Kịch bản nguy hiểm nhất cho bot: rổ BUY mở đầu tuần, vàng trượt qua 3.613 rồi thủng 3.600 về 3.538 (~120$) trong phiên châu Á/Âu thanh khoản mỏng mùa Giáng sinh. Ngược lại, tin Iran xấu cuối tuần có thể làm vàng gap TĂNG lúc mở cửa, hại rổ SELL.
 
 LỊCH 24H TỚI
-06:00 21/12 – vàng mở cửa tuần mới, rủi ro gap do tin Iran cuối tuần – ⚠️ bot không né
-08:15 21/12 (khoảng) – Trung Quốc công bố lãi suất LPR (dự kiến giữ 3,00%/3,50%) – ⚠️ bot không né, tác động thường nhỏ
-Cả ngày 21/12 – BoJ tăng lãi lên 1,5% có hiệu lực, thanh khoản mỏng trước Giáng sinh – ⚠️ bot không né
-Xa hơn: 20:30 23/12 – PCE tháng 11 + GDP Q3 lần cuối + đơn hàng lâu bền Mỹ (bot tự né). 24/12 Mỹ đóng cửa sớm, 25/12 nghỉ Giáng sinh.
+06:00 21/12 – vàng mở cửa tuần mới, rủi ro gap do tin Iran – ⚠️ bot không né
+08:15 21/12 (khoảng) – Trung Quốc công bố LPR, dự kiến giữ nguyên – ⚠️ bot không né, tác động nhỏ
+Cả ngày 21/12 – thanh khoản mỏng trước Giáng sinh – ⚠️ bot không né
+Xa hơn: 20:30 23/12 – PCE tháng 11 + GDP Q3 Mỹ (bot tự né). 24/12 Mỹ đóng cửa sớm, 25/12 nghỉ lễ.
 
-ĐIỂM NÓNG ĐỊA CHÍNH TRỊ (24h qua)
-Iran: phía Iran nói 4 tàu dầu trúng mìn và bốc cháy ở eo Hormuz; IRGC đe dọa giám sát/cản trở hoạt động chuyển dầu giữa các tàu. Ngoại trưởng Mỹ Rubio nói "chưa gần hơn" việc kết thúc chiến sự, dòng chảy qua Hormuz khoảng 80%. Chỉ huy Iran cảnh báo rủi ro lớn hơn cho lính Mỹ nếu giao tranh nổ lại. Mỹ vẫn phong tỏa dầu Iran. Không có tin đàm phán hay hạn chót sắp công bố.
+ĐIỂM NÓNG ĐỊA CHÍNH TRỊ
+Iran nói 4 tàu dầu trúng mìn, bốc cháy ở eo Hormuz; IRGC đe dọa hoạt động chuyển dầu giữa các tàu. Rubio: Mỹ "chưa gần hơn" việc kết thúc chiến sự, dòng chảy Hormuz ~80%. Iran cảnh báo rủi ro lớn hơn cho lính Mỹ nếu giao tranh nổ lại. Chưa có tin đàm phán hay hạn chót.
 
 LÝ DO CHẤM ĐIỂM
-Không đủ điều kiện "thị trường loạn" (biên độ thứ Sáu 1,8%, không có ngày ≥3% theo dữ liệu tìm được, chưa chạy 200$ một chiều trong 5 phiên). Nhưng xu hướng giảm rõ, giá nằm ngay trên đáy thứ Sáu, chỉ cách 3.600 khoảng 57$ (đúng bằng sức chịu bot), thêm rủi ro gap mở cửa do tin Iran cuối tuần và thanh khoản mỏng mùa lễ. Gợi ý: giảm lot, hoặc chờ sau 07:00 21/12 mới để bot mở rổ khi đã thấy cú mở cửa ổn định; nếu giá thủng 3.613 bằng nến mạnh thì nên tắt bot bằng tay.
+Không đủ điều kiện "thị trường loạn" (biên độ 1,8%, không có ngày ≥3% theo dữ liệu tìm được). Nhưng xu hướng giảm, giá sát đáy, chỉ cách 3.600 khoảng 57$ (đúng sức chịu bot), cộng rủi ro gap mở cửa do tin Iran và thanh khoản mỏng. Gợi ý: giảm lot, hoặc chờ sau 07:00 21/12 mới bật bot; nếu nến mạnh thủng 3.613 thì nên tắt bot bằng tay.
 
 Nguồn:
 https://thecompanychronicle.com/story/gold-friday-close-second-weekly-loss-3678-december-19-2026
 https://easternherald.com/market/gold-price-today-december-18-2026/
-https://menafn.com/1112136488/Daily-Gold-Trading-Report-Friday-December-18-2026
 https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc
 https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes
-https://www.thenationalnews.com/news/gulf/2026/12/20/iran-issues-threat-over-ship-to-ship-oil-transfers-in-strait-of-hormuz-escalation/
 
 Chỉ đánh giá rủi ro cho bot lưới, không phải khuyến nghị mua/bán.
